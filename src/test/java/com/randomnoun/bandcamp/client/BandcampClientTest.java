@@ -1,0 +1,205 @@
+package com.randomnoun.bandcamp.client;
+
+import java.text.SimpleDateFormat;
+import java.util.List;
+import java.util.TimeZone;
+
+import org.apache.commons.httpclient.HttpClient;
+import org.apache.commons.httpclient.cookie.CookiePolicy;
+
+import com.randomnoun.bandcamp.client.BandcampClient;
+import com.randomnoun.bandcamp.client.BandcampClient.BandcampException;
+import com.randomnoun.bandcamp.client.BandcampClient.DownloadType;
+import com.randomnoun.bandcamp.client.BandcampClient.Track;
+import com.randomnoun.bandcamp.client.BandcampClient.Album;
+import com.randomnoun.bandcamp.client.BandcampClient.Band;
+import com.randomnoun.bandcamp.client.BandcampClient.Url;
+
+import junit.framework.TestCase;
+
+public class BandcampClientTest extends TestCase {
+
+	public static String DEV_API_KEY = "logskyldahlediferlaleraortug";
+	
+	BandcampClient client;
+	
+	protected void setUp() throws Exception {
+		super.setUp();
+		client = new BandcampClient(DEV_API_KEY);
+		HttpClient httpClient = new HttpClient();
+		httpClient.getHttpConnectionManager().getParams().setConnectionTimeout(360 * 1000);
+		httpClient.getParams().setParameter("http.useragent", "User-Agent: com.randomnoun.bandcamp.bandcamp-api-client/1.0");
+		httpClient.getParams().setParameter("http.protocol.single-cookie-header", new Boolean(true));
+		httpClient.getParams().setParameter("http.protocol.cookie-policy", CookiePolicy.BROWSER_COMPATIBILITY);
+		httpClient.getParams().setParameter("http.connection.timeout", new Integer(120000));
+		client.setHttpClient(httpClient);
+
+	}
+
+	public void testGetBandInfo() throws BandcampException {
+		Band band = client.getBandInfo(3463798201L);
+		assertNotNull(band);
+		assertEquals(3463798201L, band.getId());
+		assertEquals("Amanda Palmer", band.getName());
+		assertEquals("http://www.amandapalmer.net", band.getOffsiteUrl());
+		assertEquals("amandapalmer", band.getSubdomain());
+		assertEquals("http://music.amandapalmer.net", band.getUrl());
+	}
+	
+	public void testGetAlbumInfo() throws BandcampException {
+		Album album = client.getAlbumInfo(2587417518L);
+		assertNotNull(album);
+		assertEquals("For additional information including a recording-diary by Amanda, exclusive videos, liner notes, lyrics, and much more, please visit http://www.whokilledamandapalmer.com", album.getAboutText());
+		assertEquals(null, album.getArtist());
+		assertEquals(3463798201L, album.getBandId());
+		assertEquals("For a complete list of credits, please visit http://www.whokilledamandapalmer.com/credits.php", album.getCreditsText());
+		assertEquals(DownloadType.PAID, album.getDownloadType());
+		assertEquals(2587417518L, album.getId());
+		assertEquals("http://f.bandcamp.com/z/41/81/41814958-1.jpg", album.getLargeArtUrl());
+		// releaseDate: Tue Sep 16 10:00:00 EST 2008
+		SimpleDateFormat sdf = new SimpleDateFormat("d/M/yyyy HH:mm:ss");
+		sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
+		assertEquals("16/9/2008 00:00:00", sdf.format(album.getReleaseDate()));
+		assertEquals("Who Killed Amanda Palmer", album.getTitle());
+		assertEquals(null, album.getTracks());
+		assertEquals(null, album.getUrl());
+		
+	}
+	
+	public void testGetTrackInfo() throws BandcampException {
+		Track track = client.getTrackInfo(1269403107L);
+		assertNotNull(track);
+		assertEquals("Recorded live in Prague, Czech Republic at Palác Akropolis on May 5th, 2010", track.getAboutText());
+		assertEquals(1003295408L, track.getAlbumId());
+		assertEquals(null, track.getArtist());
+		assertEquals(3463798201L, track.getBandId());
+		char lf = new Character('\012');
+		char cr = new Character('\015');
+		String s = "Featuring: Amanda Palmer (ukulele and vocals) " + cr + lf + 
+		  cr + lf +
+		  "Mixed and Mastered by Mick Wordley at Mixmasters Studios in Adelaide, Australia - mixmasters.com.au" + cr + lf + 
+		  cr + lf +
+		  "Written by Colin Charles Greenwood, Jonathan Richard Guy Greenwood, Paul Lansky, Edward John O'Brien, and Thomas Edward Yorke; published by WARNER CHAPPELL MUSIC INTERNATIONAL LTD.";
+		
+		for (int i=0; i<s.length(); i++) {
+			if (track.getCreditsText().charAt(i)!=s.charAt(i)) {
+				System.out.println("diff at pos " + i + " '" + track.getCreditsText().charAt(i) + "' (" + ((long) track.getCreditsText().charAt(i)) + ") v '" + s.charAt(i) + "' (" + ((long) s.charAt(i)) + ")");
+			}
+		}
+		assertEquals(s, track.getCreditsText());
+		assertEquals(DownloadType.PAID, track.getDownloadType());
+		assertEquals(317.378, track.getDuration());
+		assertEquals(1269403107L, track.getId());
+		assertEquals(null, track.getLargeArtUrl());
+		assertEquals("When you were here before, " + cr + lf +
+			"couldn't look you in the eye. " + cr + lf +
+			"You're just like an angel," + cr + lf +
+			"your skin makes me cry. " + cr + lf +
+			"You float like a feather," + cr + lf +
+			"in a beautiful world " + cr + lf +
+			"You're so fucking special," + cr + lf +
+			"I wish I was special..." + cr + lf +
+			"" + cr + lf +
+			"But I'm a creep, I'm a weirdo." + cr + lf +
+			"What the hell am I doing here?" + cr + lf +
+			"I don't belong here. " + cr + lf +
+			"" + cr + lf +
+			"I don't care if it hurts, " + cr + lf +
+			"I want to have control. " + cr + lf +
+			"I want a perfect body," + cr + lf +
+			"I want a perfect soul." + cr + lf +
+			"I want you to notice," + cr + lf +
+			"when I'm not around. " + cr + lf +
+			"You're so fucking special," + cr + lf +
+			"I wish I was special." + cr + lf +
+			"" + cr + lf +
+			"But I'm a creep, I'm a weirdo." + cr + lf +
+			"What the hell am I doing here?" + cr + lf +
+			"I don't belong here" + cr + lf +
+			"" + cr + lf +
+			"She's running out the door, " + cr + lf +
+			"she's running, " + cr + lf +
+			"she run, run, run, run, run." + cr + lf +
+			"" + cr + lf +
+			"Whatever makes you happy," + cr + lf +
+			"whatever you want. " + cr + lf +
+			"You're so fucking special," + cr + lf +
+			"I wish I was special," + cr + lf +
+			"" + cr + lf +
+			"but I'm a creep, I'm a weirdo." + cr + lf +
+			"What the hell am I doing here?" + cr + lf +
+			"I don't belong here," + cr + lf +
+			"I don't belong here.", track.getLyrics());
+		assertEquals(7, track.getNumber());
+		assertEquals(null, track.getReleaseDate());
+		assertEquals(null, track.getSmallArtUrl());
+		assertEquals(null, track.getStreamingUrl());
+		assertEquals("Creep (Live in Prague)", track.getTitle());
+		assertEquals("/track/creep-live-in-prague?pk=142", track.getUrl());
+	}
+	
+	public void testGetUrlInfo() throws BandcampException {
+		Url url = client.getUrlInfo("cults.bandcamp.com");
+		assertNotNull(url);
+		assertNull(url.getAlbumId());
+		assertNull(url.getBandId());
+		assertEquals(new Long(4214473200L), url.getTrackId());
+		
+		url = client.getUrlInfo("http://music.sufjan.com/track/enchanting-ghost");
+		assertNotNull(url);
+		assertNull(url.getAlbumId());
+		assertNull(url.getBandId());
+		assertEquals(new Long(203035041L), url.getTrackId());
+	}
+	
+	public void testGetBandsByName() throws BandcampException {
+		List<Band> bands = client.getBandsByName("baron von luxxury");
+		assertNotNull(bands);
+		assertEquals(bands.size(), 2);
+		Band b = bands.get(0);
+		assertEquals(1366501350L, b.getId());
+		assertEquals("Baron von Luxxury", b.getName());
+		assertEquals("http://www.baronvonluxxury.com", b.getOffsiteUrl());
+		assertEquals("luxxury", b.getSubdomain());
+		assertEquals("http://luxxury.bandcamp.com", b.getUrl());
+		b = bands.get(1);
+		assertEquals(3773098762L, b.getId());
+		assertEquals("Baron Von Luxxury", b.getName());
+		assertEquals("null", b.getOffsiteUrl()); // is the word "null"
+		assertEquals("baronvonluxxury", b.getSubdomain());
+		assertEquals("http://baronvonluxxury.bandcamp.com", b.getUrl());
+		
+		
+		bands = client.getBandsByName("cults,mountain man,jonathan mann");
+		assertNotNull(bands);
+		assertEquals(0, bands.size()); // huh ?
+	}
+	
+	public void testGetBandDiscography() throws BandcampException {
+		List<Object> result = client.getBandDiscography(203035041);
+		assertNotNull(result);
+		assertEquals(9, result.size());
+		Album a = (Album) result.get(0);
+		assertEquals(null, a.getAboutText());
+		assertEquals("Sufjan Stevens", a.getArtist());
+		assertEquals(203035041L, a.getBandId());
+		assertEquals(null, a.getCreditsText());
+		assertEquals(DownloadType.PAID, a.getDownloadType());
+		assertEquals(670192006L, a.getId());
+		assertEquals("http://f.bandcamp.com/z/33/57/3357571954-1.jpg", a.getLargeArtUrl());
+		// assertEquals(new Date("Fri Aug 20 10:00:00 EST 2010"), a.getReleaseDate());
+		SimpleDateFormat sdf = new SimpleDateFormat("d/M/yyyy HH:mm:ss");
+		sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
+		assertEquals("20/8/2010 00:00:00", sdf.format(a.getReleaseDate()));
+		assertEquals("http://f.bandcamp.com/z/66/24/662451815-1.jpg", a.getSmallArtUrl());
+		assertEquals("All Delighted People EP", a.getTitle());
+		assertEquals(null, a.getTracks());
+		assertEquals(null, a.getUrl());
+		
+		a = (Album) result.get(1);
+		// ... and so on ...
+		
+	}
+	
+		
+}
