@@ -25,6 +25,11 @@
         <scope>compile</scope>
      </dependency>
   </dependencies>
+  <scm>
+    <connection>scm:svn:pserver:vmaint@cvs.dev.randomnoun:/randomnoun:bandcamp-api-client</connection>
+    <developerConnection>scm:svn:pserver:vmaint@cvs.dev.randomnoun:/randomnoun:bandcamp-api-client</developerConnection>
+  </scm>
+  
   <build>  
   <finalName>bandcamp-api-client</finalName>  
     <resources>
