@@ -55,7 +55,7 @@ public class BandcampClientTest extends TestCase {
 		assertEquals("For a complete list of credits, please visit http://www.whokilledamandapalmer.com/credits.php", album.getCreditsText());
 		assertEquals(DownloadType.PAID, album.getDownloadType());
 		assertEquals(2587417518L, album.getId());
-		assertEquals("http://f.bandcamp.com/z/41/81/41814958-1.jpg", album.getLargeArtUrl());
+		assertEquals("http://f0.bcbits.com/z/41/81/41814958-1.jpg", album.getLargeArtUrl());
 		// releaseDate: Tue Sep 16 10:00:00 EST 2008
 		SimpleDateFormat sdf = new SimpleDateFormat("d/M/yyyy HH:mm:ss");
 		sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
@@ -186,12 +186,12 @@ public class BandcampClientTest extends TestCase {
 		assertEquals(null, a.getCreditsText());
 		assertEquals(DownloadType.PAID, a.getDownloadType());
 		assertEquals(670192006L, a.getId());
-		assertEquals("http://f.bandcamp.com/z/33/57/3357571954-1.jpg", a.getLargeArtUrl());
+		assertEquals("http://f0.bcbits.com/z/33/57/3357571954-1.jpg", a.getLargeArtUrl());
 		// assertEquals(new Date("Fri Aug 20 10:00:00 EST 2010"), a.getReleaseDate());
 		SimpleDateFormat sdf = new SimpleDateFormat("d/M/yyyy HH:mm:ss");
 		sdf.setTimeZone(TimeZone.getTimeZone("UTC"));
 		assertEquals("20/8/2010 00:00:00", sdf.format(a.getReleaseDate()));
-		assertEquals("http://f.bandcamp.com/z/66/24/662451815-1.jpg", a.getSmallArtUrl());
+		assertEquals("http://f0.bcbits.com/z/66/24/662451815-1.jpg", a.getSmallArtUrl());
 		assertEquals("All Delighted People EP", a.getTitle());
 		assertEquals(null, a.getTracks());
 		assertEquals(null, a.getUrl());
