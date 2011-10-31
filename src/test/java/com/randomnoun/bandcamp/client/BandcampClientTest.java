@@ -53,7 +53,7 @@ public class BandcampClientTest extends TestCase {
 		assertEquals(null, album.getArtist());
 		assertEquals(3463798201L, album.getBandId());
 		assertEquals("For a complete list of credits, please visit http://www.whokilledamandapalmer.com/credits.php", album.getCreditsText());
-		assertEquals(DownloadType.PAID, album.getDownloadType());
+		assertEquals(/*DownloadType.PAID*/ null, album.getDownloadType());
 		assertEquals(2587417518L, album.getId());
 		assertEquals("http://f0.bcbits.com/z/41/81/41814958-1.jpg", album.getLargeArtUrl());
 		// releaseDate: Tue Sep 16 10:00:00 EST 2008

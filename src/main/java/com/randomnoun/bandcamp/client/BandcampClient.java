@@ -812,13 +812,15 @@ public class BandcampClient {
 		}
 		album.setTitle(albumJs.getString("title"));
 		album.setReleaseDate(new Date(albumJs.getLong("release_date")*1000));
-		long downloadable = albumJs.getLong("downloadable");
-		if (downloadable!=1 && downloadable!=2) {
-			throw new BandcampException("Unknown downloadable value " + downloadable +
-				" (expected 1 or 2)");
+		if (albumJs.has("downloadable")) {
+			long downloadable = albumJs.getLong("downloadable");
+			if (downloadable!=1 && downloadable!=2) {
+				throw new BandcampException("Unknown downloadable value " + downloadable +
+					" (expected 1 or 2)");
+			}
+			DownloadType downloadType = downloadable==1 ? DownloadType.FREE : DownloadType.PAID;
+			album.setDownloadType(downloadType);
 		}
-		DownloadType downloadType = downloadable==1 ? DownloadType.FREE : DownloadType.PAID;
-		album.setDownloadType(downloadType);
 		
 		if (hasTracks) {
 			JSONArray tracksJs = albumJs.getJSONArray("tracks");
