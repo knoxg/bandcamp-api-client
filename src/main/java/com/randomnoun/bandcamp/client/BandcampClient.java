@@ -112,13 +112,13 @@ public class BandcampClient {
 	public static class Band {
 		/** the numeric id of the band. */
 		long id;
-		/** the band�s name. This may not be unique, especially if the band is shy about their name. */
+		/** the band's name. This may not be unique, especially if the band is shy about their name. */
 		String name;
-		/** the band�s subdomain. This will be unique across all the bands. */
+		/** the band's subdomain. This will be unique across all the bands. */
 		String subdomain;
-		/** the band�s home page. */
+		/** the band's home page. */
 		String url;
-		/** the band�s alternate home page, not on Bandcamp. */
+		/** the band's alternate home page, not on Bandcamp. */
 		String offsiteUrl;
 		/**  Returns the id
 		 * @return the id
@@ -187,29 +187,29 @@ public class BandcampClient {
 	}
 	
 	public static class Album {
-		/** the album�s numeric id.  */
+		/** the album's numeric id.  */
 		long id;
-		/** the band�s numeric id.  */
+		/** the band's numeric id.  */
 		long bandId;
-		/** the album�s title. */
+		/** the album's title. */
 		String title;
-		/** the album�s release date, expressed as an integer of epoch seconds. */
+		/** the album's release date, expressed as an integer of epoch seconds. */
 		Date releaseDate;
 		/** 1 if the album is free, 2 if paid. */
 		DownloadType downloadType;
-		/** the album�s URL. */
+		/** the album's URL. */
 		String url;
 		/** array of tracks, the info for each track is the same as you get from the track/info function. */
 		List<Track> tracks;
-		/** the album�s �about� text, if any. */
+		/** the album's 'about' text, if any. */
 		String aboutText;
-		/** the album�s credits, if any. */
+		/** the album's credits, if any. */
 		String creditsText;
-		/** URL to the album�s cover art, 100�100, if any.  */
+		/** URL to the album's cover art, 100'100, if any.  */
 		String smallArtUrl;
-		/** 350�350. */
+		/** 350'350. */
 		String largeArtUrl;
-		/** the album�s artist, if different than the band�s name. */
+		/** the album's artist, if different than the band's name. */
 		String artist;
 		/**  Returns the id
 		 * @return the id
@@ -358,37 +358,37 @@ public class BandcampClient {
 	}
 	
 	public static class Track {
-		/** the track�s numeric id. */
+		/** the track's numeric id. */
 		long id;
-		/** the album�s numeric id. */
+		/** the album's numeric id. */
 		long albumId;
-		/** the band�s numeric id. */
+		/** the band's numeric id. */
 		long bandId;
-		/** the track�s title. */
+		/** the track's title. */
 		String title;
 		/** the track number on the album. */
 		long number;
-		/** the track�s duration, in seconds (double). */
+		/** the track's duration, in seconds (double). */
 		double duration;
-		/** the track�s release date if it�s different than the album�s release date, expressed as an integer of epoch seconds. */
+		/** the track's release date if it's different than the album's release date, expressed as an integer of epoch seconds. */
 		Date releaseDate;
 		/** 1 if the track is free, 2 if paid. */
 		DownloadType downloadType;
-		/** the relative URL of the track. Note that this is relative, as opposed to the album info URL that�s absolute. This is a bug and will be fixed in future versions. */
+		/** the relative URL of the track. Note that this is relative, as opposed to the album info URL that's absolute. This is a bug and will be fixed in future versions. */
 		String url;
-		/** the URL to the track�s mp3-128 audio. */
+		/** the URL to the track's mp3-128 audio. */
 		String streamingUrl;
-		/** the track�s lyrics, if any. */
+		/** the track's lyrics, if any. */
 		String lyrics;
-		/** the track�s �about� text, if any. */
+		/** the track's 'about' text, if any. */
 		String aboutText;
-		/** the track�s credits, if any. */
+		/** the track's credits, if any. */
 		String creditsText;
-		/** URL to the track�s art, 100�100, only present if it�s different than the album�s cover art. */
+		/** URL to the track's art, 100'100, only present if it's different than the album's cover art. */
 		String smallArtUrl;
-		/** 350�350. */
+		/** 350'350. */
 		String largeArtUrl;
-		/** the track�s artist, if different than the album�s artist. */
+		/** the track's artist, if different than the album's artist. */
 		String artist;
 		/**  Returns the id
 		 * @return the id
@@ -586,11 +586,11 @@ public class BandcampClient {
 
 	
 	public static class Url {
-		/** the band�s numeric id. */
+		/** the band's numeric id. */
 		Long bandId;
-		/** the album�s numeric id. */
+		/** the album's numeric id. */
 		Long albumId;
-		/** the track�s numeric id. */
+		/** the track's numeric id. */
 		Long trackId;
 		/**  Returns the bandId
 		 * @return the bandId
