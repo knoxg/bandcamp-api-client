@@ -69,7 +69,7 @@ public class BandcampClientTest extends TestCase {
 	public void testGetTrackInfo() throws BandcampException {
 		Track track = client.getTrackInfo(1269403107L);
 		assertNotNull(track);
-		assertEquals("Recorded live in Prague, Czech Republic at Pal·c Akropolis on May 5th, 2010", track.getAboutText());
+		assertEquals("Recorded live in Prague, Czech Republic at Pal√°c Akropolis on May 5th, 2010", track.getAboutText());
 		assertEquals(1003295408L, track.getAlbumId());
 		assertEquals(null, track.getArtist());
 		assertEquals(3463798201L, track.getBandId());
@@ -165,7 +165,7 @@ public class BandcampClientTest extends TestCase {
 		b = bands.get(1);
 		assertEquals(3773098762L, b.getId());
 		assertEquals("Baron Von Luxxury", b.getName());
-		assertEquals("null", b.getOffsiteUrl()); // is the word "null"
+		assertEquals("http://baronvonluxxury.com", b.getOffsiteUrl());
 		assertEquals("baronvonluxxury", b.getSubdomain());
 		assertEquals("http://baronvonluxxury.bandcamp.com", b.getUrl());
 		
