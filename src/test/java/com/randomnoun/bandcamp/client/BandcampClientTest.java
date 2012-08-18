@@ -69,15 +69,21 @@ public class BandcampClientTest extends TestCase {
 	public void testGetTrackInfo() throws BandcampException {
 		Track track = client.getTrackInfo(1269403107L);
 		assertNotNull(track);
-		System.out.println("This should have an accented a in it: 'Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010'");
-		System.out.println("So should this:                       '" + track.getAboutText() + "'");
+		String s = "Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010";
+		for (int i=0; i<s.length(); i++) {
+			if (track.getAboutText().charAt(i)!=s.charAt(i)) {
+				System.out.println("diff at pos " + i + " '" + track.getAboutText().charAt(i) + "' (" + ((long) track.getAboutText().charAt(i)) + ") v '" + s.charAt(i) + "' (" + ((long) s.charAt(i)) + ")");
+			}
+		}
+
+		
 		assertEquals("Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010", track.getAboutText());
 		assertEquals(1003295408L, track.getAlbumId());
 		assertEquals(null, track.getArtist());
 		assertEquals(3463798201L, track.getBandId());
 		char lf = new Character('\012');
 		char cr = new Character('\015');
-		String s = "Featuring: Amanda Palmer (ukulele and vocals) " + cr + lf + 
+		s = "Featuring: Amanda Palmer (ukulele and vocals) " + cr + lf + 
 		  cr + lf +
 		  "Mixed and Mastered by Mick Wordley at Mixmasters Studios in Adelaide, Australia - mixmasters.com.au" + cr + lf + 
 		  cr + lf +
