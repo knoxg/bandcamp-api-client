@@ -69,7 +69,7 @@ public class BandcampClientTest extends TestCase {
 	public void testGetTrackInfo() throws BandcampException {
 		Track track = client.getTrackInfo(1269403107L);
 		assertNotNull(track);
-		assertEquals("Recorded live in Prague, Czech Republic at Palác Akropolis on May 5th, 2010", track.getAboutText());
+		assertEquals("Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010", track.getAboutText());
 		assertEquals(1003295408L, track.getAlbumId());
 		assertEquals(null, track.getArtist());
 		assertEquals(3463798201L, track.getBandId());
