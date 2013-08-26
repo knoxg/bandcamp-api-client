@@ -26,8 +26,9 @@
      </dependency>
   </dependencies>
   <scm>
-    <connection>scm:svn:pserver:vmaint@cvs.dev.randomnoun:/randomnoun:bandcamp-api-client</connection>
-    <developerConnection>scm:svn:pserver:vmaint@cvs.dev.randomnoun:/randomnoun:bandcamp-api-client</developerConnection>
+    <connection>scm:cvs:pserver:anonymous@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</connection>
+    <developerConnection>scm:cvs:pserver:vmaint@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</developerConnection>
+    <url>http://cvs.randomnoun.com/cvsweb/cvsweb.cgi/bandcamp-api-client</url>
   </scm>
   
   <build>  
