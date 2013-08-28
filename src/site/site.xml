@@ -80,7 +80,7 @@
 <span class="color-highlight">randomnoun</span> bandcamp-api-client
 ]]>
         </name>
-        <href>http://www.randomnoun.com/mvn/bandcamp-api-client</href>
+        <href>http://code.randomnoun.com/bandcamp-api-client/index.html</href>
       </brand>
       <slogan>Java bindings for the Bandcamp API</slogan>
       <titleTemplate>%2$s | %1$s</titleTemplate>
