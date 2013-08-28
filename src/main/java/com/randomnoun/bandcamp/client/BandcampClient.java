@@ -22,27 +22,17 @@ import com.randomnoun.bandcamp.to.Url;
 
 /** A client for the bandcamp API.
  * 
- * <p>Modules supported by this client (eventually):
+ * <p>Modules supported by this client:
  * 
  * <table>
  * <tr><th>Module</th><th>Version<th><th>Requests</th></tr>
- * <tr><td>Band</td><td>3</td><td>search (single name), 
- *   discography (single bandId), 
- *   info (single bandId)</tr>
- * <tr><td>Album</td><td>2</td><td>info</td></tr>
- * <tr><td>Track</td><td>3</td><td>info</td></tr>
- * <tr><td>URL</td><td>1</td><td>info</td></tr>
+ * <tr><td>Band</td><td>3</td><td>search (single name): {@link BandcampClient#getBandsByName(String)}, 
+ *   discography (single bandId): {@link BandcampClient#getBandDiscography(long)}, 
+ *   info (single bandId): {@link BandcampClient#getBandInfo(long)}</tr>
+ * <tr><td>Album</td><td>2</td><td>info: {@link BandcampClient#getAlbumInfo(long)}</td></tr>
+ * <tr><td>Track</td><td>3</td><td>info: {@link BandcampClient#getTrackInfo(long)}</td></tr>
+ * <tr><td>URL</td><td>1</td><td>info: {@link BandcampClient#getUrlInfo(String)}</td></tr>
  * </table>
- * 
- * {@link BandcampClient#getAlbumInfo(long)} 
- * {@link BandcampClient#getBandDiscography(long)}
- * {@link BandcampClient#getBandInfo(long)}
- * {@link BandcampClient#getBandsByName(String)}
- * {@link BandcampClient#getTrackInfo(long)}
- * {@link BandcampClient#getUrlInfo(String)}
- * 
- * 
- * 
  * 
  * @author knoxg
  * @version $Revision$
@@ -75,6 +65,12 @@ public class BandcampClient {
 	}
 	*/
 	
+	/** Returns information about a band.
+	 * 
+	 * @param bandId the numeric id of the band
+	 * @return a Band object containing information about a band
+	 * @throws BandcampException
+	 */
 	public Band getBandInfo(long bandId) throws BandcampException {
 		try {
 			
@@ -98,6 +94,12 @@ public class BandcampClient {
 		}
 	}
 
+	/** Returns information about an album
+	 * 
+	 * @param albumId the numeric id of the album you want info about
+	 * @return an Album object containing information about an album
+	 * @throws BandcampException
+	 */
 	public Album getAlbumInfo(long albumId) throws BandcampException {
 		try {
 			GetMethod getMethod = new GetMethod("http://api.bandcamp.com/api/album/2/info" + 
@@ -116,6 +118,12 @@ public class BandcampClient {
 		}
 	}
 
+	/** Returns information about a track.
+	 * 
+	 * @param trackId the numeric id of the track
+	 * @return a Track object containing information about a track
+	 * @throws BandcampException
+	 */
 	public Track getTrackInfo(long trackId) throws BandcampException {
 		try {
 			GetMethod getMethod = new GetMethod("http://api.bandcamp.com/api/track/1/info" + 
@@ -138,7 +146,12 @@ public class BandcampClient {
 		}
 	}
 
-	
+	/** Resolves a Bandcamp URL to its band, album or track
+	 * 
+	 * @param url the Bandcamp URL of a band, album or track that you want to resolve. The scheme ("http://") is optional. 
+	 * @return a Url object containing band, track and album information about the url
+	 * @throws BandcampException
+	 */
 	public Url getUrlInfo(String url) throws BandcampException {
 		try {
 			Url urlObj = new Url();
@@ -161,7 +174,15 @@ public class BandcampClient {
 			throw new BandcampException("Error retrieving url '" + url + "'", ioe);
 		}
 	}
-	
+
+	/** Searches for bands by name. The names must match exactly, except that case is ignored.
+     * You can search for more than one name at a time by separating the URL-encoded names with commas. 
+     * There’s a limit of 12 names in a single request.
+	 * 
+	 * @param name one or more band names to search for, comma separated. There is currently a maximum of 12 names at a time
+	 * @return List of matching bands. 
+	 * @throws BandcampException
+	 */
 	public List<Band> getBandsByName(String name) throws BandcampException {
 		try {
 			GetMethod getMethod = new GetMethod("http://api.bandcamp.com/api/band/3/search" + 
@@ -186,7 +207,21 @@ public class BandcampClient {
 		}
 	}
 	
-	/** Return list of Track and Album objects */
+	/** Returns a band's discography. This is the "top level" discography, meaning all of the band's 
+	 * albums and tracks that aren't on an album. To get an album's tracks you use the album/info function.
+	 * 
+	 * <p>This call can be used in batch mode, where you can specify multiple band ids separated by commas. 
+	 * All the discographies for the bands are fetched in one call and returned to you in a hash, mapping 
+	 * the band ids to individual discography blobs. 
+	 * 
+	 * <p>Returns list of {@link com.randomnoun.bandcamp.to.Track} and {@link com.randomnoun.bandcamp.to.Album} 
+	 * objects 
+	 *
+	 * @param bandId the numeric id of the band
+	 * 
+	 * @return a list of {@link com.randomnoun.bandcamp.to.Track} and {@link com.randomnoun.bandcamp.to.Album} 
+	 *   objects 
+	 */
 	public List<Object> getBandDiscography(long bandId) throws BandcampException {
 		try {
 			GetMethod getMethod = new GetMethod("http://api.bandcamp.com/api/band/3/discography" + 
@@ -341,6 +376,8 @@ public class BandcampClient {
 		}
 		return track;
 	}
+
+	
 	
 	private static void checkApiResultsJsForError(JSONObject apiResultsJs) throws BandcampException {
 		try {
