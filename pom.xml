@@ -42,7 +42,7 @@
 	</issueManagement>
 	<ciManagement>
 		<system>Bamboo</system>
-		<url>http://bamboo.dev.randomnoun/BANDCAMPAPICLIENT</url>
+		<url>http://bamboo.dev.randomnoun:8085/bamboo/browse/MOBAPP-BANDCAMPAPICLIENT</url>
 	</ciManagement>
 	<licenses>
 		<license>
