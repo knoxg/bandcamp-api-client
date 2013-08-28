@@ -8,7 +8,7 @@
 	<url>http://code.randomnoun.com/bandcamp-api-client/index.html</url>
 	<name>Bandcamp API client</name>
 	<inceptionYear>2013</inceptionYear>
-	
+
 	<dependencies>
 		<dependency>
 			<groupId>commons-httpclient</groupId>
@@ -30,11 +30,20 @@
 			<scope>compile</scope>
 		</dependency>
 	</dependencies>
+
 	<scm>
 		<connection>scm:cvs:pserver:anonymous@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</connection>
 		<developerConnection>scm:cvs:pserver:vmaint@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</developerConnection>
 		<url>http://cvs.randomnoun.com/cvsweb/cvsweb.cgi/bandcamp-api-client</url>
 	</scm>
+	<issueManagement>
+		<system>jira</system>
+		<url>http://jira.dev.randomnoun/BANDCAMPAPICLIENT</url>
+	</issueManagement>
+	<ciManagement>
+		<system>Bamboo</system>
+		<url>http://bamboo.dev.randomnoun/BANDCAMPAPICLIENT</url>
+	</ciManagement>
 	<licenses>
 		<license>
 			<name>Simplified BSD License</name>
@@ -43,6 +52,39 @@
 			<comments>Simplified BSD License (BSD 2-clause license).</comments>
 		</license>
 	</licenses>
+	<mailingLists>
+		<mailingList>
+			<name>Randomnoun User List</name>
+			<subscribe>users-subscribe@lists.randomnoun.com</subscribe>
+			<unsubscribe>users-unsubscribe@lists.randomnoun.com</unsubscribe>
+			<post>users@lists.randomnoun.com</post>
+			<archive>http://mail-archives.randomnoun.com/mod_mbox/randomnoun-users</archive>
+		</mailingList>
+		<mailingList>
+			<name>Randomnoun Issues List</name>
+			<subscribe>issues-subscribe@lists.randomnoun.com</subscribe>
+			<unsubscribe>issues-unsubscribe@lists.randomnoun.com</unsubscribe>
+			<archive>http://mail-archives.randomnoun.com/mod_mbox/randomnoun-issues/</archive>
+		</mailingList>
+		<!-- TODO: the above, + announcements list + notifications list -->
+	</mailingLists>
+	<developers>
+		<developer>
+			<id>knoxg</id>
+			<name>Greg Knox</name>
+			<email>knoxg@randomnoun.com</email>
+			<organization>randomnoun</organization>
+			<organizationUrl>http://www.randomnoun.com</organizationUrl>
+			<roles>
+				<role>Software Gazelle</role>
+			</roles>
+			<timezone>+10</timezone>
+			<properties>
+				<picUrl>http://www.gravatar.com/avatar/10b6f00fa8d70d6f4e042558a9433086.jpg</picUrl>
+			</properties>
+		</developer>
+	</developers>
+	<!-- <contributors> <contributor> <name>none yet</name> </contributor> </contributors> -->
 
 	<build>
 		<finalName>bandcamp-api-client</finalName>
@@ -106,7 +148,7 @@
 							<artifactId>doxia-module-html</artifactId>
 							<version>0.0.1-SNAPSHOT</version>
 						</dependency>
-						
+
 						<!-- for ReaderInputStream; not sure why this isn't brought in by doxia-module-html -->
 						<dependency>
 							<groupId>commons-io</groupId>
@@ -131,6 +173,7 @@
 					<javadocDirectory>${project.basedir}/src/main/javadoc</javadocDirectory>
 					<docfilessubdirs>true</docfilessubdirs>
 					<author>true</author>
+					<linksource>true</linksource>
 				</configuration>
 				<reportSets>
 					<reportSet>
@@ -165,7 +208,7 @@
 				<version>2.3</version>
 				<configuration>
 					<linkJavadoc>true</linkJavadoc>
-					<javadocDir>target/site/apidocs</javadocDir> <!-- this will break when deployed  -->
+					<javadocDir>target/site/apidocs</javadocDir> <!-- this will break when deployed -->
 				</configuration>
 			</plugin>
 
