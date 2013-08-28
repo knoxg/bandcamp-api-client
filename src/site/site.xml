@@ -164,7 +164,7 @@ Java bindings for the <a href="http://bandcamp.com/developer" title="Bandcamp">B
     </breadcrumbs>
   
     <menu name="Main" inherit="top">
-      <item name="Home" href="./" />
+      <item name="Home" href="index.html" />
       <!--
       <item name="GitHub project" href="http://github.com/andriusvelykis/reflow-maven-skin/" />
       <item name="Blog" href="http://andrius.velykis.lt/tag/reflow-maven-skin/" />
@@ -172,7 +172,7 @@ Java bindings for the <a href="http://bandcamp.com/developer" title="Bandcamp">B
       <item name="Release notes" href="changes-report.html" />
     </menu>
     <menu name="Download" inherit="top">
-      <item name="Download" href="skin/index.html#Usage" />
+      <item name="Download" href="index.html#Usage" />
       <item name="License" href="license.html" />
     </menu>
     <menu name="Documentation" inherit="bottom">
