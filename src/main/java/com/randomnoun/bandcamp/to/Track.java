@@ -3,7 +3,11 @@ package com.randomnoun.bandcamp.to;
 import java.util.Date;
 
 
-
+/** An object encapsulating a track. 
+*
+* @author knoxg
+* @version $id$
+*/
 public class Track {
 	/** the track's numeric id. */
 	long id;

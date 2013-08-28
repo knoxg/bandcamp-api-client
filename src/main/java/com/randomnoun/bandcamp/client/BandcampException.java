@@ -3,6 +3,14 @@ package com.randomnoun.bandcamp.client;
 import java.io.IOException;
 import java.text.ParseException;
 
+/** A typed exception that my be thrown by any of the data retrieval methods of the 
+ * {@link BandcampClient} class.  
+ *
+ * <p>This class will preserve the errorcode and message returned by the Bandcamp API. 
+ *
+ * @author knoxg
+ * @version $id$
+ */
 public class BandcampException extends Exception {
 	private ErrorCode errorCode;
 	

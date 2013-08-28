@@ -1,5 +1,10 @@
 package com.randomnoun.bandcamp.to;
 
+/** An object encapsulating a track URL. 
+*
+* @author knoxg
+* @version $id$
+*/
 public class Url {
 	/** the band's numeric id. */
 	Long bandId;

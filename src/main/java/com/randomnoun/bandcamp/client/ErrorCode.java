@@ -1,5 +1,10 @@
 package com.randomnoun.bandcamp.client;
 
+/** An ErrorCode returned by the Bandcamp API, as returned within the {@link BandcampException} class.
+ * 
+ * @author knoxg
+ * @version $Id$
+ */
 public enum ErrorCode {
 	UNKNOWN, 
 	GENERAL_IO_EXCEPTION,

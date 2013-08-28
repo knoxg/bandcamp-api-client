@@ -29,10 +29,20 @@ import com.randomnoun.bandcamp.to.Url;
  * <tr><td>Band</td><td>3</td><td>search (single name), 
  *   discography (single bandId), 
  *   info (single bandId)</tr>
- * <tr><td>Album</td><td>3</td><td>info</td></tr>
+ * <tr><td>Album</td><td>2</td><td>info</td></tr>
  * <tr><td>Track</td><td>3</td><td>info</td></tr>
- * <tr><td>URL</td><td>3</td><td>info</td></tr>
+ * <tr><td>URL</td><td>1</td><td>info</td></tr>
  * </table>
+ * 
+ * {@link BandcampClient#getAlbumInfo(long)} 
+ * {@link BandcampClient#getBandDiscography(long)}
+ * {@link BandcampClient#getBandInfo(long)}
+ * {@link BandcampClient#getBandsByName(String)}
+ * {@link BandcampClient#getTrackInfo(long)}
+ * {@link BandcampClient#getUrlInfo(String)}
+ * 
+ * 
+ * 
  * 
  * @author knoxg
  * @version $Revision$

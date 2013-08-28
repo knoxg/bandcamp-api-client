@@ -4,7 +4,11 @@ import java.util.Date;
 import java.util.List;
 
 
-
+/** An object encapsulating an album. 
+ *
+ * @author knoxg
+ * @version $id$
+ */
 public class Album {
 	/** the album's numeric id.  */
 	long id;
