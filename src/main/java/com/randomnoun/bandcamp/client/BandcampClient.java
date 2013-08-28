@@ -48,8 +48,8 @@ public class BandcampClient {
     public static final String _revision = "$Id$";
 
 	private String apiKey;
-	//private long resultPageSize = 50;
-	HttpClient httpClient; // @TODO allow this to use a WebClient later
+	
+	HttpClient httpClient; 
 
 	/** Create a new BandcampClient with the supplied apiKey. A HTTP client must be supplied
 	 * before this class can be used to retrieve information from Bandcamp. The default
@@ -65,12 +65,6 @@ public class BandcampClient {
 	public void setHttpClient(HttpClient httpClient) {
 		this.httpClient = httpClient;
 	}
-	
-	/*
-	public void setResultPageSize(long resultPageSize) {
-		this.resultPageSize = resultPageSize;
-	}
-	*/
 	
 	/** Returns information about a band.
 	 * 
