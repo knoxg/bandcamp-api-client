@@ -1,0 +1,37 @@
+<!-- this HTML file will be preprocessed by the Velocity template engine, which should replace
+     the project.groupId strings below
+-->
+
+<h2>Usage</h2>
+
+<p>To use this Maven project, include it in your <a href="http://maven.apache.org/pom.html">project model</a>
+
+<pre>
+&lt;project&gt;
+  ...
+  &lt;dependencies&gt;
+    ...
+    &lt;dependency&gt;
+      &lt;groupId&gt;${project.groupId}&lt;/groupId&gt;
+      &lt;artifactId&gt;${project.artifactId}&lt;/artifactId&gt;
+      &lt;version&gt;${project.version}&lt;/version&gt;
+    &lt;/dependency&gt;
+    ...    
+  &lt;/dependencies&gt;
+  ...
+&lt;/project&gt;
+</pre>
+
+<h2>Examples</h2>
+
+<p>See the <a href="../site/apidocs/index.html">Javadoc overview</a> for an example program that uses the API.  
+
+<p>The <a href="../site-xref-test/index.html">unit tests</a> accompanying this project include further examples. 
+
+<h2>Configuration</h2>
+
+Description of configuring the thing
+
+<!--
+Kind of hoping that this works
+-->
