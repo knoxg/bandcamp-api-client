@@ -229,6 +229,11 @@
 			<url>http://nexus.dev.randomnoun:8082/nexus/content/repositories/snapshots/</url>
 			<uniqueVersion>false</uniqueVersion>
 		</snapshotRepository>
+		<site>
+      		<id>site</id>
+      		<name>bandcamp-api-client Website</name>
+      		<url>scp://code.dev.randomnoun/var/www/code.dev.randomnoun/bandcamp-api-client/</url>
+    	</site>
 	</distributionManagement>
 
 	<properties>
