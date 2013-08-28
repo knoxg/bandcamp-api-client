@@ -1,11 +1,19 @@
 package com.randomnoun.bandcamp.to;
 
+/* (c) 2013 randomnoun. All Rights Reserved. This work is licensed under a
+ * BSD Simplified License. (http://www.randomnoun.com/bsd-simplified.html)
+ */
+
 /** An object encapsulating a track URL. 
  *
  * @author knoxg
  * @version $Id$
  */
 public class Url {
+
+	/** A revision marker to be used in exception stack traces. */
+    public static final String _revision = "$Id$";
+
 	/** the band's numeric id. */
 	Long bandId;
 	/** the album's numeric id. */

@@ -1,5 +1,9 @@
 package com.randomnoun.bandcamp.to;
 
+/* (c) 2013 randomnoun. All Rights Reserved. This work is licensed under a
+ * BSD Simplified License. (http://www.randomnoun.com/bsd-simplified.html)
+ */
+
 import java.util.Date;
 
 /** An object encapsulating a track. 
@@ -8,6 +12,10 @@ import java.util.Date;
  * @version $Id$
  */
 public class Track {
+
+    /** A revision marker to be used in exception stack traces. */
+    public static final String _revision = "$Id$";
+
 	/** the track's numeric id. */
 	long id;
 	/** the album's numeric id. */

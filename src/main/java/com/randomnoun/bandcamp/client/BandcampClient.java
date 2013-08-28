@@ -1,5 +1,9 @@
 package com.randomnoun.bandcamp.client;
 
+/* (c) 2013 randomnoun. All Rights Reserved. This work is licensed under a
+ * BSD Simplified License. (http://www.randomnoun.com/bsd-simplified.html)
+ */
+
 import java.io.IOException;
 import java.io.InputStreamReader;
 import java.net.URLEncoder;
@@ -39,6 +43,9 @@ import com.randomnoun.bandcamp.to.Url;
  * @see http://bandcamp.com/developer
  */
 public class BandcampClient {
+
+    /** A revision marker to be used in exception stack traces. */
+    public static final String _revision = "$Id$";
 
 	private String apiKey;
 	//private long resultPageSize = 50;

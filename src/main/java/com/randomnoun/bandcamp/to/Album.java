@@ -1,8 +1,11 @@
 package com.randomnoun.bandcamp.to;
 
+/* (c) 2013 randomnoun. All Rights Reserved. This work is licensed under a
+ * BSD Simplified License. (http://www.randomnoun.com/bsd-simplified.html)
+ */
+
 import java.util.Date;
 import java.util.List;
-
 
 /** An object encapsulating an album. 
  *
@@ -10,7 +13,10 @@ import java.util.List;
  * @version $Id$
  */
 public class Album {
-	/** the album's numeric id.  */
+    /** A revision marker to be used in exception stack traces. */
+    public static final String _revision = "$Id$";
+
+    /** the album's numeric id.  */
 	long id;
 	/** the band's numeric id.  */
 	long bandId;

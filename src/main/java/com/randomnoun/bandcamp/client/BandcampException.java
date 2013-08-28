@@ -1,5 +1,9 @@
 package com.randomnoun.bandcamp.client;
 
+/* (c) 2013 randomnoun. All Rights Reserved. This work is licensed under a
+ * BSD Simplified License. (http://www.randomnoun.com/bsd-simplified.html)
+ */
+
 import java.io.IOException;
 import java.text.ParseException;
 
@@ -12,6 +16,10 @@ import java.text.ParseException;
  * @version $Id$
  */
 public class BandcampException extends Exception {
+
+    /** A revision marker to be used in exception stack traces. */
+    public static final String _revision = "$Id$";
+	
 	private ErrorCode errorCode;
 	
 	public BandcampException(String message) {
