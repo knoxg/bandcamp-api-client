@@ -71,7 +71,7 @@ public class BandcampClientTest extends TestCase {
 		// this sometimes comes through as Ã¡ (firefox/bnedev02), sometimes as ?? (bnestg01), and sometimes as an á (everywhere else) 
 		String s = "Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010";
 		String s2 = "Recorded live in Prague, Czech Republic at Pal\u00c3\u00a1c Akropolis on May 5th, 2010";
-		String s3 = "Recorded live in Prague, Czech Republic at Pal\u0FFFD\u0FFFD Akropolis on May 5th, 2010";
+		String s3 = "Recorded live in Prague, Czech Republic at Pal\uFFFD\uFFFDc Akropolis on May 5th, 2010";
 		
 		for (int i=0; i<s3.length(); i++) {
 			if (track.getAboutText().charAt(i)!=s3.charAt(i)) {
