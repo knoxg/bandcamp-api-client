@@ -12,6 +12,10 @@ UL.bullet LI {
 object, supplying the <a href="http://bandcamp.com/developer#key_request">API key</a> supplied by 
 <a href="http://www.bandcamp.com">Bandcamp</a>.
 
+<p>You must then set the client's <a href="http://hc.apache.org/httpclient-3.x/">HttpClient</a> object, 
+which is a reference to an instance of the 
+<a href="http://hc.apache.org/httpclient-3.x/">Apache HttpClient</a> class. You may update this class'es timeout and user-agent strings as required. 
+
 <p>Once you have a  {@link com.randomnoun.bandcamp.client.BandcampClient} object, you can invoke
 any of the bandcamp API modules by calling methods on that object:
 
@@ -38,6 +42,7 @@ any of the bandcamp API modules by calling methods on that object:
 
 <pre style="margin-left: 10px;">
 {@link com.randomnoun.bandcamp.client.BandcampClient} bc = new {@link com.randomnoun.bandcamp.client.BandcampClient}("logskyldahlediferlaleraortug");
+bc.setHttpClient(new HttpClient());
 List<{@link com.randomnoun.bandcamp.to.Band}> bands = client.getBandsByName("baron von luxxury");
 System.out.println(bands.get(0).getOffsiteUrl());
 </pre>
@@ -116,7 +121,8 @@ public class BandcampClientTest extends TestCase {
     public void testGetTrackInfo() throws BandcampException {
         Track track = client.getTrackInfo(1269403107L);
         assertNotNull(track);
-        // this sometimes comes through as รก (firefox/bnedev02), and sometimes as an แ (everywhere else) 
+        
+        // this sometimes is returned as รก (bamboo), and sometimes as an แ (everywhere else) 
         String s = "Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010";
         String s2 = "Recorded live in Prague, Czech Republic at Pal\u00c3\u00a1c Akropolis on May 5th, 2010";
 
