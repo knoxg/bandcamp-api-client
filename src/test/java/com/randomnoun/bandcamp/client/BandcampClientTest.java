@@ -8,12 +8,11 @@ import org.apache.commons.httpclient.HttpClient;
 import org.apache.commons.httpclient.cookie.CookiePolicy;
 
 import com.randomnoun.bandcamp.client.BandcampClient;
-import com.randomnoun.bandcamp.client.BandcampClient.BandcampException;
-import com.randomnoun.bandcamp.client.BandcampClient.DownloadType;
-import com.randomnoun.bandcamp.client.BandcampClient.Track;
-import com.randomnoun.bandcamp.client.BandcampClient.Album;
-import com.randomnoun.bandcamp.client.BandcampClient.Band;
-import com.randomnoun.bandcamp.client.BandcampClient.Url;
+import com.randomnoun.bandcamp.to.Album;
+import com.randomnoun.bandcamp.to.Band;
+import com.randomnoun.bandcamp.to.DownloadType;
+import com.randomnoun.bandcamp.to.Track;
+import com.randomnoun.bandcamp.to.Url;
 
 import junit.framework.TestCase;
 
