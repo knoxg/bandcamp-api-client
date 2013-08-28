@@ -178,7 +178,7 @@ public class BandcampClient {
 
 	/** Searches for bands by name. The names must match exactly, except that case is ignored.
      * You can search for more than one name at a time by separating the URL-encoded names with commas. 
-     * There’s a limit of 12 names in a single request.
+     * There's a limit of 12 names in a single request.
 	 * 
 	 * @param name one or more band names to search for, comma separated. There is currently a maximum of 12 names at a time
 	 * @return List of matching bands. 
