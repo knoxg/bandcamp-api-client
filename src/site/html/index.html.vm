@@ -30,7 +30,10 @@
 
 <h2>Configuration</h2>
 
-Description of configuring the thing
+You will need to apply for a <a href="http://bandcamp.com/developer#key_request">bandcamp API key</a> in order 
+to use this project. This key should be supplied as a parameter to the 
+<a href="../site/apidocs/com/randomnoun/bandcamp/client/BandcampClient.html">BandcampClient</a> object.
+
 
 <!--
 Kind of hoping that this works

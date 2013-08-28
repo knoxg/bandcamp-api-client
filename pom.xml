@@ -4,7 +4,11 @@
 	<groupId>com.randomnoun.bandcamp</groupId>
 	<artifactId>bandcamp-api-client</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<description>Java project containing classes for the bandcamp API (http://bandcamp.com/developer)	</description>
+	<description>Java project containing classes for the bandcamp API (http://bandcamp.com/developer)</description>
+	<url>http://code.randomnoun.com/bandcamp-api-client/index.html</url>
+	<name>Bandcamp API client</name>
+	<inceptionYear>2013</inceptionYear>
+	
 	<dependencies>
 		<dependency>
 			<groupId>commons-httpclient</groupId>
@@ -31,6 +35,14 @@
 		<developerConnection>scm:cvs:pserver:vmaint@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</developerConnection>
 		<url>http://cvs.randomnoun.com/cvsweb/cvsweb.cgi/bandcamp-api-client</url>
 	</scm>
+	<licenses>
+		<license>
+			<name>Simplified BSD License</name>
+			<url>http://www.randomnoun.com/bsd-simplified.html</url>
+			<distribution>repo</distribution>
+			<comments>Simplified BSD License (BSD 2-clause license).</comments>
+		</license>
+	</licenses>
 
 	<build>
 		<finalName>bandcamp-api-client</finalName>
@@ -110,7 +122,6 @@
 
 	<reporting>
 		<plugins>
-		<!--  during site creation
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-javadoc-plugin</artifactId>
@@ -154,10 +165,9 @@
 				<version>2.3</version>
 				<configuration>
 					<linkJavadoc>true</linkJavadoc>
-					<javadocDir>target/site/apidocs</javadocDir> < ! - - this will break when deployed  - - >
+					<javadocDir>target/site/apidocs</javadocDir> <!-- this will break when deployed  -->
 				</configuration>
 			</plugin>
-			-->
 
 		</plugins>
 	</reporting>
@@ -180,6 +190,5 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 	</properties>
-
 
 </project>
