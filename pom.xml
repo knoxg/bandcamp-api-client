@@ -80,7 +80,7 @@
 			</roles>
 			<timezone>+10</timezone>
 			<properties>
-				<picUrl>http://www.gravatar.com/avatar/10b6f00fa8d70d6f4e042558a9433086.jpg</picUrl>
+				<picUrl>http://www.gravatar.com/avatar/10b6f00fa8d70d6f4e042558a9433086.jpg?s=32</picUrl>
 			</properties>
 		</developer>
 	</developers>
@@ -179,6 +179,7 @@
 					<reportSet>
 						<reports>
 							<report>javadoc</report>
+							<report>test-javadoc</report>
 						</reports>
 					</reportSet>
 				</reportSets>
