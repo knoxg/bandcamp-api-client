@@ -35,7 +35,7 @@ import com.randomnoun.bandcamp.to.Url;
  * </table>
  * 
  * @author knoxg
- * @version $Revision$
+ * @version $Id$
  * @see http://bandcamp.com/developer
  */
 public class BandcampClient {

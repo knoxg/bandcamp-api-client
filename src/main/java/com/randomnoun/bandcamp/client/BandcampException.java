@@ -9,7 +9,7 @@ import java.text.ParseException;
  * <p>This class will preserve the errorcode and message returned by the Bandcamp API. 
  *
  * @author knoxg
- * @version $id$
+ * @version $Id$
  */
 public class BandcampException extends Exception {
 	private ErrorCode errorCode;

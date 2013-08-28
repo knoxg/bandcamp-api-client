@@ -1,10 +1,10 @@
 package com.randomnoun.bandcamp.to;
 
 /** An object encapsulating a band. 
-*
-* @author knoxg
-* @version $id$
-*/
+ *
+ * @author knoxg
+ * @version $Id$
+ */
 public class Band {
 	/** the numeric id of the band. */
 	long id;

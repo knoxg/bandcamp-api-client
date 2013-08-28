@@ -7,7 +7,7 @@ import java.util.List;
 /** An object encapsulating an album. 
  *
  * @author knoxg
- * @version $id$
+ * @version $Id$
  */
 public class Album {
 	/** the album's numeric id.  */
