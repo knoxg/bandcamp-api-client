@@ -65,13 +65,14 @@
  <custom>
     <reflowSkin>
       <!-- Change this to 'false' for local development, i.e. file:// URLs -->
-      <protocolRelativeURLs>false</protocolRelativeURLs>
+      <protocolRelativeURLs>true</protocolRelativeURLs>
       <smoothScroll>true</smoothScroll>
       <theme>default</theme>
       <highlightJs>true</highlightJs>
       <highlightJsTheme>github</highlightJsTheme>
-      <!-- don't put a trailing slash on this -->
+      <!-- for local dev only; don't put a trailing slash on this 
       <absoluteResourceURL>file:///C:/Documents and Settings/knoxg/workspace-3.7.1-sts-2.8.1/bandcamp-api-client/target/site</absoluteResourceURL>
+      -->
       <brand>
         <!-- Brand text in top-left part of the site -->
         <name>
