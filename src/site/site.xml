@@ -89,7 +89,7 @@
       <tocTopMax>6</tocTopMax>
       <!-- Include the documentation and tools in the top navigation (in addition to links) -->
       <topNav>Documentation|Tools|Contribute</topNav>
-      <!-- Split menus in the bottom navigation -->
+      <!-- Split menus in the bottom navigation. (Tools and Contribute are commented out below) -->
       <bottomNav maxSpan="9" >
         <column>Main|Tools</column>
         <column>Download|Contribute</column>

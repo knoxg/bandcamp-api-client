@@ -225,6 +225,7 @@
 		<site>
       		<id>site</id>
       		<name>bandcamp-api-client Website</name>
+      		<!-- this will be externally visible at http://code.randomnoun.com/bandcamp-api-client -->
       		<url>scp://code.dev.randomnoun/var/www/code.dev.randomnoun/bandcamp-api-client/</url>
     	</site>
 	</distributionManagement>
