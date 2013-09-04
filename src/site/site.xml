@@ -64,9 +64,10 @@
 
  <custom>
     <reflowSkin>
-      <!-- uncomment this for local dev and change protocolRelativeURLs to false (creates file:// URLs) -->  
+      <!-- uncomment this for local dev and change protocolRelativeURLs to false (creates file:// URLs)   
       <absoluteResourceURL>file:///C:/Documents and Settings/knoxg/workspace-3.7.1-sts-2.8.1/bandcamp-api-client/target/site</absoluteResourceURL>
-      <protocolRelativeURLs>false</protocolRelativeURLs>
+      -->
+      <protocolRelativeURLs>true</protocolRelativeURLs>
       <smoothScroll>true</smoothScroll>
       <theme>default</theme>
       <highlightJs>true</highlightJs>
