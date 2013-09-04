@@ -64,15 +64,14 @@
 
  <custom>
     <reflowSkin>
-      <!-- Change this to 'false' for local development, i.e. file:// URLs -->
-      <protocolRelativeURLs>true</protocolRelativeURLs>
+      <!-- uncomment this for local dev and change protocolRelativeURLs to false (creates file:// URLs) -->  
+      <absoluteResourceURL>file:///C:/Documents and Settings/knoxg/workspace-3.7.1-sts-2.8.1/bandcamp-api-client/target/site</absoluteResourceURL>
+      <protocolRelativeURLs>false</protocolRelativeURLs>
       <smoothScroll>true</smoothScroll>
       <theme>default</theme>
       <highlightJs>true</highlightJs>
       <highlightJsTheme>github</highlightJsTheme>
-      <!-- for local dev only; don't put a trailing slash on this 
-      <absoluteResourceURL>file:///C:/Documents and Settings/knoxg/workspace-3.7.1-sts-2.8.1/bandcamp-api-client/target/site</absoluteResourceURL>
-      -->
+      
       <brand>
         <!-- Brand text in top-left part of the site -->
         <name>
@@ -112,10 +111,10 @@ Java bindings for the <a href="http://bandcamp.com/developer" title="Bandcamp">B
           <!-- no ToC on the main index page -->
           <toc>false</toc>
           <markPageHeader>false</markPageHeader>
-          <!--  <sections>
+          <sections>
             <columns>2</columns>
-            <body />
-          </sections>  -->
+            <body/>
+          </sections>
         </index>
         <contribute>
           <breadcrumbs>false</breadcrumbs>

@@ -49,7 +49,7 @@ mvn co-ordinates from the pom.xml
 
 <h2>Download</h2>
 
-If you're not using maven, you can download the binary and source JARs using these links:
+<p>If you're not using maven, you can download the binary and source JARs using these links:</p>
 
 <!-- 
   Using P element's here because doxia doesn't work well with DIVs. 
@@ -65,6 +65,9 @@ If you're not using maven, you can download the binary and source JARs using the
 <sub class="small"><a href="${srcUrl}">${srcBasename}</a></sub>
 </p>
 
+<p>The links above are contained within the <a href="${repos}">randomnoun public maven repository</a>
+
+<hr/>
 
 <h2>Examples</h2>
 
