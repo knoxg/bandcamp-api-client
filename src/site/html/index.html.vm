@@ -78,9 +78,9 @@ List<Band> bands = client.getBandsByName("baron von luxxury");
 System.out.println(bands.get(0).getOffsiteUrl());
 </pre>
 
-<p>See the <a href="../site/apidocs/index.html">Javadoc overview</a> for an example program that uses the API.  
+<p>See the <a href="apidocs/index.html">Javadoc overview</a> for an example program that uses the API.  
 
-<p>The <a href="../site-xref-test/index.html">unit tests</a> accompanying this project include further examples. 
+<p>The <a href="xref-test/index.html">unit tests</a> accompanying this project include further examples. 
 
 <h2>Configuration</h2>
 
@@ -88,7 +88,7 @@ System.out.println(bands.get(0).getOffsiteUrl());
 to use the bandcamp API. 
 
 <p>This key should be supplied as a parameter to the 
-<a href="../site/apidocs/com/randomnoun/bandcamp/client/BandcampClient.html">BandcampClient</a> constructor.
+<a href="apidocs/com/randomnoun/bandcamp/client/BandcampClient.html">BandcampClient</a> constructor.
 
 <!--
 Kind of hoping that this works
