@@ -34,7 +34,7 @@
 		<connection>scm:cvs:pserver:anonymous@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</connection>
 		<developerConnection>scm:cvs:pserver:vmaint@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</developerConnection>
 		<url>http://cvs.randomnoun.com/cvsweb/cvsweb.cgi/bandcamp-api-client</url>
-  </scm>
+    </scm>
 	<issueManagement>
 		<system>jira</system>
 		<url>http://jira.dev.randomnoun/BANDCAMPAPICLIENT</url>
@@ -146,7 +146,7 @@
 						<dependency>
 							<groupId>com.randomnoun.maven.doxia</groupId>
 							<artifactId>doxia-module-html</artifactId>
-							<version>0.0.2-SNAPSHOT</version>
+							<version>0.0.2</version>
 						</dependency>
 					</dependencies>
 				</plugin>
