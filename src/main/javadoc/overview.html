@@ -121,11 +121,11 @@ public class BandcampClientTest extends TestCase {
     public void testGetTrackInfo() throws BandcampException {
         Track track = client.getTrackInfo(1269403107L);
         assertNotNull(track);
-        
-        // this sometimes is returned as รก (bamboo), and sometimes as an แ (everywhere else) 
+        // these characters are sometimes decoded as รก (firefox/bnedev02), sometimes as ?? (bnestg01), and sometimes as an แ (everywhere else)
+        // so much for write once, run anywhere. probably some encoding mismatch somewhere up the inputstream chain
+        // have enforced UTF-8 in the BandcampClient class. 
         String s = "Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010";
-        String s2 = "Recorded live in Prague, Czech Republic at Pal\u00c3\u00a1c Akropolis on May 5th, 2010";
-
+        
         //for (int i=0; i&lt;s.length(); i++) {
         //    if (track.getAboutText().charAt(i)!=s.charAt(i)) {
         //        System.out.println("diff at pos " + i + " '" + track.getAboutText().charAt(i) + "' (" + ((long) track.getAboutText().charAt(i)) + ") v '" + s.charAt(i) + "' (" + ((long) s.charAt(i)) + ")");
@@ -134,7 +134,7 @@ public class BandcampClientTest extends TestCase {
 
         // assertEquals("Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010", track.getAboutText());
         System.out.println("Received track '" + track.getAboutText() + "'");
-        assertTrue(track.getAboutText().equals(s) || track.getAboutText().equals(s2));
+        assertTrue(track.getAboutText().equals(s));
         assertEquals(1003295408L, track.getAlbumId());
         assertEquals(null, track.getArtist());
         assertEquals(3463798201L, track.getBandId());
@@ -145,7 +145,7 @@ public class BandcampClientTest extends TestCase {
           "Mixed and Mastered by Mick Wordley at Mixmasters Studios in Adelaide, Australia - mixmasters.com.au" + cr + lf + 
           cr + lf +
           "Written by Colin Charles Greenwood, Jonathan Richard Guy Greenwood, Paul Lansky, Edward John O'Brien, and Thomas Edward Yorke; published by WARNER CHAPPELL MUSIC INTERNATIONAL LTD.";
-
+        
         for (int i=0; i&lt;s.length(); i++) {
             if (track.getCreditsText().charAt(i)!=s.charAt(i)) {
                 System.out.println("diff at pos " + i + " '" + track.getCreditsText().charAt(i) + "' (" + ((long) track.getCreditsText().charAt(i)) + ") v '" + s.charAt(i) + "' (" + ((long) s.charAt(i)) + ")");
