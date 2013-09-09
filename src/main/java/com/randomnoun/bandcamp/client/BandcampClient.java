@@ -40,7 +40,7 @@ import com.randomnoun.bandcamp.to.Url;
  * 
  * @author knoxg
  * @version $Id$
- * @see http://bandcamp.com/developer
+ * @see "http://bandcamp.com/developer"
  */
 public class BandcampClient {
 
