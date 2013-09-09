@@ -146,7 +146,7 @@
 						<dependency>
 							<groupId>com.randomnoun.maven.doxia</groupId>
 							<artifactId>doxia-module-html</artifactId>
-							<version>0.0.2-SNAPSHOT</version> <!-- this is 0.0.2, trust me -->
+							<version>0.0.2</version> 
 						</dependency>
 					</dependencies>
 				</plugin>
@@ -162,6 +162,8 @@
 	    -Darguments=-Dgpg.passphrase=PASSPHRASE -Dgpg.passphrase=PASSPHRASE 
 	  command-line options when releasing, 
 	  as per https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven
+	  unless that doesn't work, in which case updating settings.xml instead, 
+	  as per http://stackoverflow.com/questions/14114528/avoid-gpg-signing-prompt-when-using-maven-release-plugin
 	-->
 	<profiles>
 		<profile>
