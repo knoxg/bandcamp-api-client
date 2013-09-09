@@ -54,7 +54,6 @@ public class BandcampClient {
 	/** Create a new BandcampClient with the supplied apiKey. A HTTP client must be supplied
 	 * before this class can be used to retrieve information from Bandcamp. The default
 	 * page size for list responses is 50, but this can be modified via the 
-	 * {{@link #setResultPageSize(long)} method. 
 	 * 
 	 * @param apiKey The bandcamp-supplied API key for this application.
 	 */
@@ -287,7 +286,8 @@ public class BandcampClient {
 	 * @param hasTracks false if this is an album returned by the
 	 *   getDiscography() call.
 	 * @param setAlbumId
-	 * @return
+	 * 
+	 * @return information for an album.
 	 * @throws JSONException
 	 * @throws BandcampException
 	 */
@@ -346,7 +346,7 @@ public class BandcampClient {
 	 * smallArtUrl, largeArtUrl, artist, about, credits, downloadType
 	 * 
 	 * @param trackJs
-	 * @return
+	 * @return track information.
 	 * @throws JSONException
 	 * @throws BandcampException
 	 */
