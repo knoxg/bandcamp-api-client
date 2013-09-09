@@ -79,7 +79,9 @@ public class BandcampClient {
 				"?band_id=" + bandId + 
 				"&key=" + apiKey);
 			httpClient.executeMethod(getMethod);
-			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream()));
+			// NB: the charset in the response is returned as "ISO-8859-1" on this machine, 
+			// but the byte stream supplied by bandcamp needs to be parsed as "UTF8".  
+			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream(), "UTF8" /*getMethod.getResponseCharSet()*/));
 			JSONObject bandJs = new JSONObject(tokener);
 			checkApiResultsJsForError(bandJs);
 			Band band = toBand(bandJs);
@@ -107,7 +109,9 @@ public class BandcampClient {
 				"?album_id=" + albumId + 
 				"&key=" + apiKey);
 			httpClient.executeMethod(getMethod);
-			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream()));
+			// NB: the charset in the response is returned as "ISO-8859-1" on this machine, 
+			// but the byte stream supplied by bandcamp needs to be parsed as "UTF8".  
+			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream(), "UTF8" /*getMethod.getResponseCharSet()*/));
 			JSONObject albumJs = new JSONObject(tokener);
 			checkApiResultsJsForError(albumJs);
 			Album album = toAlbum(albumJs, true, albumId);
@@ -131,7 +135,9 @@ public class BandcampClient {
 				"?track_id=" + trackId + 
 				"&key=" + apiKey);
 			httpClient.executeMethod(getMethod);
-			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream()));
+			// NB: the charset in the response is returned as "ISO-8859-1" on this machine, 
+			// but the byte stream supplied by bandcamp needs to be parsed as "UTF8".  
+			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream(), "UTF8" /*getMethod.getResponseCharSet()*/));
 			JSONObject trackJs = new JSONObject(tokener);
 			checkApiResultsJsForError(trackJs);
 			Track track = toTrack(trackJs);
@@ -161,7 +167,9 @@ public class BandcampClient {
 				"?url=" + URLEncoder.encode(url, "UTF-8") + 
 				"&key=" + apiKey);
 			httpClient.executeMethod(getMethod);
-			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream()));
+			// NB: the charset in the response is returned as "ISO-8859-1" on this machine, 
+			// but the byte stream supplied by bandcamp needs to be parsed as "UTF8".  
+			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream(), "UTF8" /*getMethod.getResponseCharSet()*/));
 			JSONObject apiResultJs = new JSONObject(tokener);
 			checkApiResultsJsForError(apiResultJs);
 			
@@ -190,7 +198,9 @@ public class BandcampClient {
 				"?name=" + URLEncoder.encode(name, "UTF-8") + 
 				"&key=" + apiKey);
 			httpClient.executeMethod(getMethod);
-			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream()));
+			// NB: the charset in the response is returned as "ISO-8859-1" on this machine, 
+			// but the byte stream supplied by bandcamp needs to be parsed as "UTF8".  
+			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream(), "UTF8" /*getMethod.getResponseCharSet()*/));
 			JSONObject apiResultJs = new JSONObject(tokener);
 			checkApiResultsJsForError(apiResultJs);
 			JSONArray resultsJs = apiResultJs.getJSONArray("results");
@@ -229,7 +239,9 @@ public class BandcampClient {
 				"?band_id=" + bandId + 
 				"&key=" + apiKey);
 			httpClient.executeMethod(getMethod);
-			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream()));
+			// NB: the charset in the response is returned as "ISO-8859-1" on this machine, 
+			// but the byte stream supplied by bandcamp needs to be parsed as "UTF8".  
+			JSONTokener tokener = new JSONTokener(new InputStreamReader(getMethod.getResponseBodyAsStream(), "UTF8" /*getMethod.getResponseCharSet()*/));
 			JSONObject apiResultJs = new JSONObject(tokener);
 			checkApiResultsJsForError(apiResultJs);
 			JSONArray resultsJs = apiResultJs.getJSONArray("discography");

@@ -68,20 +68,20 @@ public class BandcampClientTest extends TestCase {
 	public void testGetTrackInfo() throws BandcampException {
 		Track track = client.getTrackInfo(1269403107L);
 		assertNotNull(track);
-		// this sometimes comes through as Ã¡ (firefox/bnedev02), sometimes as ?? (bnestg01), and sometimes as an á (everywhere else) 
+		// these characters are sometimes decoded as Ã¡ (firefox/bnedev02), sometimes as ?? (bnestg01), and sometimes as an á (everywhere else)
+		// so much for write once, run anywhere. probably some encoding mismatch somewhere up the inputstream chain
+		// have enforced UTF-8 in the BandcampClient class. 
 		String s = "Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010";
-		String s2 = "Recorded live in Prague, Czech Republic at Pal\u00c3\u00a1c Akropolis on May 5th, 2010";
-		String s3 = "Recorded live in Prague, Czech Republic at Pal\uFFFD\uFFFDc Akropolis on May 5th, 2010";
 		
-		//for (int i=0; i<s3.length(); i++) {
-		//	if (track.getAboutText().charAt(i)!=s3.charAt(i)) {
-		//		System.out.println("diff at pos " + i + " '" + track.getAboutText().charAt(i) + "' (" + ((long) track.getAboutText().charAt(i)) + ") v '" + s3.charAt(i) + "' (" + ((long) s3.charAt(i)) + ")");
+		//for (int i=0; i<s.length(); i++) {
+		//	if (track.getAboutText().charAt(i)!=s.charAt(i)) {
+		//		System.out.println("diff at pos " + i + " '" + track.getAboutText().charAt(i) + "' (" + ((long) track.getAboutText().charAt(i)) + ") v '" + s.charAt(i) + "' (" + ((long) s.charAt(i)) + ")");
 		//	}
 		//}
-		
+
 		// assertEquals("Recorded live in Prague, Czech Republic at Pal\u00e1c Akropolis on May 5th, 2010", track.getAboutText());
 		System.out.println("Received track '" + track.getAboutText() + "'");
-		assertTrue(track.getAboutText().equals(s) || track.getAboutText().equals(s2) || track.getAboutText().equals(s3));
+		assertTrue(track.getAboutText().equals(s));
 		assertEquals(1003295408L, track.getAlbumId());
 		assertEquals(null, track.getArtist());
 		assertEquals(3463798201L, track.getBandId());
