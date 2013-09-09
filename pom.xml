@@ -156,7 +156,8 @@
 	</build>
 
 	<!-- 
-	  Yay repeatable builds except when it's running on a different machine ! 
+	  Yay repeatable builds except when it's running on a different machine or referencing 
+	  the automagic performRelease profile ! 
 	  Don't forget to install the appropriate version of gpg.exe, and include the repeatable 
 	    -Darguments=-Dgpg.passphrase=PASSPHRASE -Dgpg.passphrase=PASSPHRASE 
 	  command-line options when releasing, 
