@@ -154,7 +154,7 @@
 						<dependency>
 							<groupId>com.randomnoun.maven.doxia</groupId>
 							<artifactId>doxia-module-html</artifactId>
-							<version>0.0.2</version>
+							<version>1.0.0</version>
 						</dependency>
 						<dependency>
 						<!-- add support for ssh/scp -->
