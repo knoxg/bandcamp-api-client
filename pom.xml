@@ -28,6 +28,14 @@
 			<type>jar</type>
 			<scope>compile</scope>
 		</dependency>
+		
+		
+		<dependency>
+		    <groupId>lt.velykis.maven.skins</groupId>
+    <artifactId>reflow-maven-skin</artifactId>
+    <version>1.0.0</version>
+		</dependency>
+		
 	</dependencies>
 
 	<scm>
@@ -154,7 +162,8 @@
 				<plugin>
 					<groupId>org.apache.maven.plugins</groupId>
 					<artifactId>maven-site-plugin</artifactId>
-					<version>3.3</version>
+					<!--  setting this to 3.3 causes 32 different velocity errors in META-INF/maven/site.vm -->
+					<version>3.2</version> 
 					<dependencies>
 						<dependency><!-- add support for ssh/scp -->
 							<groupId>org.apache.maven.wagon</groupId>
