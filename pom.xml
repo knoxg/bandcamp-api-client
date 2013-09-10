@@ -156,22 +156,15 @@
 							<artifactId>doxia-module-html</artifactId>
 							<version>0.0.2</version>
 						</dependency>
-					</dependencies>
-				</plugin>
-
-				<plugin>
-					<groupId>org.apache.maven.plugins</groupId>
-					<artifactId>maven-site-plugin</artifactId>
-					<!--  setting this to 3.3 causes 32 different velocity errors in META-INF/maven/site.vm -->
-					<version>3.2</version> 
-					<dependencies>
-						<dependency><!-- add support for ssh/scp -->
+						<dependency>
+						<!-- add support for ssh/scp -->
 							<groupId>org.apache.maven.wagon</groupId>
 							<artifactId>wagon-ssh</artifactId>
 							<version>1.0</version>
 						</dependency>
 					</dependencies>
 				</plugin>
+
 
 			</plugins>
 		</pluginManagement>
