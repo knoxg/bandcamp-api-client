@@ -3,7 +3,9 @@
 }
 
 .download-button {
+	background-color:#99CF00;
     background: -moz-linear-gradient(19% 75% 90deg, #6DB700, #99CF00) repeat scroll 0 0 transparent;
+    background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#99CF00), to(#6DB700));
     border-color: #C3F83A #82A528 #58701B #C3F83A;
     border-left: 1px solid #C3F83A;
     border-radius: 10px 10px 10px 10px;
@@ -40,6 +42,8 @@
 }
 .download-button:hover {
     background: -moz-linear-gradient(19% 75% 90deg, #99CF00, #6DB700) repeat scroll 0 0 transparent;
+    background: -webkit-linear-gradient(19% 75% 90deg, #99CF00, #6DB700) repeat scroll 0 0 transparent;
+    
     decoration: none;
 }
 
