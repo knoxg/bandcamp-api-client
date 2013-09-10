@@ -61,19 +61,13 @@
 	</licenses>
 	<mailingLists>
 		<mailingList>
-			<name>Randomnoun User List</name>
-			<subscribe>users-subscribe@lists.randomnoun.com</subscribe>
-			<unsubscribe>users-unsubscribe@lists.randomnoun.com</unsubscribe>
-			<post>users@lists.randomnoun.com</post>
-			<archive>http://mail-archives.randomnoun.com/mod_mbox/randomnoun-users</archive>
+			<name>Bandcamp-api-client Mailing List</name>
+			<subscribe>bandcamp-api-client-subscribe@lists.randomnoun.com</subscribe>
+			<unsubscribe>bandcamp-api-client-unsubscribe@lists.randomnoun.com</unsubscribe>
+			<post>bandcamp-api-client@lists.randomnoun.com</post>
+			<archive>http://lists.randomnoun.com/pipermail/bandcamp-api-client/</archive>
 		</mailingList>
-		<mailingList>
-			<name>Randomnoun Issues List</name>
-			<subscribe>issues-subscribe@lists.randomnoun.com</subscribe>
-			<unsubscribe>issues-unsubscribe@lists.randomnoun.com</unsubscribe>
-			<archive>http://mail-archives.randomnoun.com/mod_mbox/randomnoun-issues/</archive>
-		</mailingList>
-		<!-- TODO: the above, + announcements list + notifications list -->
+		<!-- TODO: a generic announcements / notifications list -->
 	</mailingLists>
 	<developers>
 		<developer>
