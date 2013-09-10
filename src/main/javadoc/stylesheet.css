@@ -516,15 +516,15 @@ DIV.footer DIV.subTitle {
     color: #333333;
 }
 .topNav {
-    background-color: #f7f7f7;
+    background-color: #f0f0f0;
     background-image: none;
-    background-image: -moz-linear-gradient(top, #ffffff, #f2f2f2);
-    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#f2f2f2));
-    background-image: -webkit-linear-gradient(top, #ffffff, #f2f2f2);
-    background-image: -o-linear-gradient(top, #ffffff, #f2f2f2);
-    background-image: linear-gradient(to bottom, #ffffff, #f2f2f2);
+    background-image: -moz-linear-gradient(top, #ffffff, #e8e8e8);
+    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#e8e8e8));
+    background-image: -webkit-linear-gradient(top, #ffffff, #e8e8e8);
+    background-image: -o-linear-gradient(top, #ffffff, #e8e8e8);
+    background-image: linear-gradient(to bottom, #ffffff, #e8e8e8);
     background-repeat: repeat-x;
-    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#fff2f2f2', GradientType=0);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#ffe8e8e8', GradientType=0);
 	
 	
 	/*background-image: none;
@@ -594,15 +594,15 @@ ul.subNavList li:first-child {
 }
 .overviewSummary caption span, .packageSummary caption span, .contentContainer ul.blockList li.blockList caption span, .summary caption span, .classUseContainer caption span, .constantValuesContainer caption span {
     
-    background-color: #f7f7f7;
+    background-color: #f0f0f0;
     background-image: none;
-    background-image: -moz-linear-gradient(top, #ffffff, #f2f2f2);
-    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#f2f2f2));
-    background-image: -webkit-linear-gradient(top, #ffffff, #f2f2f2);
-    background-image: -o-linear-gradient(top, #ffffff, #f2f2f2);
-    background-image: linear-gradient(to bottom, #ffffff, #f2f2f2);
+    background-image: -moz-linear-gradient(top, #ffffff, #e8e8e8);
+    background-image: -webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#e8e8e8));
+    background-image: -webkit-linear-gradient(top, #ffffff, #e8e8e8);
+    background-image: -o-linear-gradient(top, #ffffff, #e8e8e8);
+    background-image: linear-gradient(to bottom, #ffffff, #e8e8e8);
     background-repeat: repeat-x;
-    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#fff2f2f2', GradientType=0);
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffffff', endColorstr='#ffe8e8e8', GradientType=0);
 	
     /*background-color: #FAFAFA;
     background-image: none;
