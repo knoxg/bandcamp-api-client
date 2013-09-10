@@ -28,9 +28,9 @@ public class Track {
 	long number;
 	/** the track's duration, in seconds (double). */
 	double duration;
-	/** the track's release date if it's different than the album's release date, expressed as an integer of epoch seconds. */
+	/** the track's release date if it's different than the album's release date. */
 	Date releaseDate;
-	/** 1 if the track is free, 2 if paid. */
+	/** whether the track download is free or paid */
 	DownloadType downloadType;
 	/** the relative URL of the track. Note that this is relative, as opposed to the album info URL that's absolute. This is a bug and will be fixed in future versions. */
 	String url;
@@ -42,200 +42,203 @@ public class Track {
 	String aboutText;
 	/** the track's credits, if any. */
 	String creditsText;
-	/** URL to the track's art, 100'100, only present if it's different than the album's cover art. */
+	/** URL to the track's art, 100x100, only present if it's different than the album's cover art. */
 	String smallArtUrl;
-	/** 350'350. */
+	/** URL to the track's art, 350x350. */
 	String largeArtUrl;
 	/** the track's artist, if different than the album's artist. */
 	String artist;
-	/**  Returns the id
-	 * @return the id
+	
+	/**  Returns the track's numeric id
+	 * @return the track's numeric id
 	 */
 	public long getId() {
 		return id;
 	}
-	/** Sets the id
-	 * @param id the id to set
+	/** Sets the track's numeric id
+	 * @param id the track's numeric id
 	 */
 	public void setId(long id) {
 		this.id = id;
 	}
-	/**  Returns the albumId
-	 * @return the albumId
+	/**  Returns the album's numeric id
+	 * @return the album's numeric id
 	 */
 	public long getAlbumId() {
 		return albumId;
 	}
-	/** Sets the albumId
-	 * @param albumId the albumId to set
+	/** Sets the album's numeric id
+	 * @param albumId the album's numeric id
 	 */
 	public void setAlbumId(long albumId) {
 		this.albumId = albumId;
 	}
-	/**  Returns the bandId
-	 * @return the bandId
+	/**  Returns the band's numeric id
+	 * @return the band's numeric id
 	 */
 	public long getBandId() {
 		return bandId;
 	}
-	/** Sets the bandId
-	 * @param bandId the bandId to set
+	/** Sets the band's numeric id
+	 * @param bandId the band's numeric id
 	 */
 	public void setBandId(long bandId) {
 		this.bandId = bandId;
 	}
-	/**  Returns the title
-	 * @return the title
+	/**  Returns the track's title
+	 * @return the track's title
 	 */
 	public String getTitle() {
 		return title;
 	}
-	/** Sets the title
-	 * @param title the title to set
+	/** Sets the track's title
+	 * @param title the track's title
 	 */
 	public void setTitle(String title) {
 		this.title = title;
 	}
-	/**  Returns the number
-	 * @return the number
+	/**  Returns the track number on the album
+	 * @return the track number on the album
 	 */
 	public long getNumber() {
 		return number;
 	}
-	/** Sets the number
-	 * @param number the number to set
+	/** Sets the track number on the album
+	 * @param number the track number on the album
 	 */
 	public void setNumber(long number) {
 		this.number = number;
 	}
-	/**  Returns the duration
-	 * @return the duration
+	/**  Returns the track's duration, in seconds
+	 * @return the track's duration, in seconds
 	 */
 	public double getDuration() {
 		return duration;
 	}
-	/** Sets the duration
-	 * @param duration the duration to set
+	/** Sets the track's duration, in seconds
+	 * @param duration the track's duration, in seconds
 	 */
 	public void setDuration(double duration) {
 		this.duration = duration;
 	}
-	/**  Returns the releaseDate
-	 * @return the releaseDate
+	/**  Returns the track's release date if it's different than the album's release date
+	 * @return the track's release date if it's different than the album's release date
 	 */
 	public Date getReleaseDate() {
 		return releaseDate;
 	}
-	/** Sets the releaseDate
-	 * @param releaseDate the releaseDate to set
+	/** Sets the track's release date if it's different than the album's release date
+	 * @param releaseDate the track's release date if it's different than the album's release date
 	 */
 	public void setReleaseDate(Date releaseDate) {
 		this.releaseDate = releaseDate;
 	}
-	/**  Returns the downloadType
-	 * @return the downloadType
+	/**  Returns whether the track download is free or paid
+	 * @return a DownloadType enum
 	 */
 	public DownloadType getDownloadType() {
 		return downloadType;
 	}
-	/** Sets the downloadType
-	 * @param downloadType the downloadType to set
+	/** Sets whether the track download is free or paid
+	 * @param downloadType a DownloadType enum
 	 */
 	public void setDownloadType(DownloadType downloadType) {
 		this.downloadType = downloadType;
 	}
-	/**  Returns the url
-	 * @return the url
+	/**  Returns the relative URL of the track. Note that this is relative, as opposed to the 
+	 * album info URL that's absolute. This is a bug and will be fixed in future versions
+	 * @return the relative URL of the track
 	 */
 	public String getUrl() {
 		return url;
 	}
-	/** Sets the url
-	 * @param url the url to set
+	/** Sets the relative URL of the track. Note that this is relative, as opposed to the 
+	 * album info URL that's absolute. This is a bug and will be fixed in future versions
+	 * @param url the relative URL of the track. 
 	 */
 	public void setUrl(String url) {
 		this.url = url;
 	}
-	/**  Returns the streamingUrl
-	 * @return the streamingUrl
+	/**  Returns the URL to the track's mp3-128 audio
+	 * @return the URL to the track's mp3-128 audio
 	 */
 	public String getStreamingUrl() {
 		return streamingUrl;
 	}
-	/** Sets the streamingUrl
-	 * @param streamingUrl the streamingUrl to set
+	/** Sets the URL to the track's mp3-128 audio
+	 * @param streamingUrl the URL to the track's mp3-128 audio
 	 */
 	public void setStreamingUrl(String streamingUrl) {
 		this.streamingUrl = streamingUrl;
 	}
-	/**  Returns the lyrics
-	 * @return the lyrics
+	/**  Returns the track's lyrics, if any
+	 * @return the track's lyrics, if any
 	 */
 	public String getLyrics() {
 		return lyrics;
 	}
-	/** Sets the lyrics
-	 * @param lyrics the lyrics to set
+	/** Sets the track's lyrics, if any
+	 * @param lyrics the track's lyrics, if any
 	 */
 	public void setLyrics(String lyrics) {
 		this.lyrics = lyrics;
 	}
-	/**  Returns the aboutText
-	 * @return the aboutText
+	/**  Returns the track's 'about' text, if any
+	 * @return the track's 'about' text, if any
 	 */
 	public String getAboutText() {
 		return aboutText;
 	}
-	/** Sets the aboutText
-	 * @param aboutText the aboutText to set
+	/** Sets the track's 'about' text, if any
+	 * @param aboutText the track's 'about' text, if any
 	 */
 	public void setAboutText(String aboutText) {
 		this.aboutText = aboutText;
 	}
-	/**  Returns the creditsText
-	 * @return the creditsText
+	/**  Returns the track's credits, if any
+	 * @return the track's credits, if any
 	 */
 	public String getCreditsText() {
 		return creditsText;
 	}
-	/** Sets the creditsText
+	/** Sets the track's credits, if any
 	 * @param creditsText the creditsText to set
 	 */
 	public void setCreditsText(String creditsText) {
 		this.creditsText = creditsText;
 	}
-	/**  Returns the smallArtUrl
-	 * @return the smallArtUrl
+	/**  Returns the URL to the track's art, 100x100, only present if it's different than the album's cover art
+	 * @return the URL to the track's art
 	 */
 	public String getSmallArtUrl() {
 		return smallArtUrl;
 	}
-	/** Sets the smallArtUrl
-	 * @param smallArtUrl the smallArtUrl to set
+	/** Sets the URL to the track's art, 100x100, only present if it's different than the album's cover art
+	 * @param smallArtUrl the URL to the track's art
 	 */
 	public void setSmallArtUrl(String smallArtUrl) {
 		this.smallArtUrl = smallArtUrl;
 	}
-	/**  Returns the largeArtUrl
-	 * @return the largeArtUrl
+	/**  Returns the URL to the track's art, 350x350
+	 * @return the URL to the track's art, 350x350
 	 */
 	public String getLargeArtUrl() {
 		return largeArtUrl;
 	}
-	/** Sets the largeArtUrl
-	 * @param largeArtUrl the largeArtUrl to set
+	/** Sets the URL to the track's art, 350x350
+	 * @param largeArtUrl the URL to the track's art, 350x350
 	 */
 	public void setLargeArtUrl(String largeArtUrl) {
 		this.largeArtUrl = largeArtUrl;
 	}
-	/**  Returns the artist
-	 * @return the artist
+	/**  Returns the track's artist, if different than the album's artist
+	 * @return the track's artist, if different than the album's artist
 	 */
 	public String getArtist() {
 		return artist;
 	}
-	/** Sets the artist
-	 * @param artist the artist to set
+	/** Sets the track's artist, if different than the album's artist
+	 * @param artist track's artist, if different than the album's artist
 	 */
 	public void setArtist(String artist) {
 		this.artist = artist;

@@ -20,38 +20,39 @@ public class Url {
 	Long albumId;
 	/** the track's numeric id. */
 	Long trackId;
-	/**  Returns the bandId
-	 * @return the bandId
+	
+	/**  Returns the band's numeric id
+	 * @return the band's numeric id
 	 */
 	public Long getBandId() {
 		return bandId;
 	}
-	/** Sets the bandId
-	 * @param bandId the bandId to set
+	/** Sets the band's numeric id
+	 * @param bandId the band's numeric id
 	 */
 	public void setBandId(Long bandId) {
 		this.bandId = bandId;
 	}
-	/**  Returns the albumId
-	 * @return the albumId
+	/**  Returns the album's numeric id
+	 * @return the album's numeric id
 	 */
 	public Long getAlbumId() {
 		return albumId;
 	}
-	/** Sets the albumId
-	 * @param albumId the albumId to set
+	/** Sets the album's numeric id
+	 * @param albumId the album's numeric id
 	 */
 	public void setAlbumId(Long albumId) {
 		this.albumId = albumId;
 	}
-	/**  Returns the trackId
-	 * @return the trackId
+	/**  Returns the track's numeric id
+	 * @return the track's numeric id
 	 */
 	public Long getTrackId() {
 		return trackId;
 	}
-	/** Sets the trackId
-	 * @param trackId the trackId to set
+	/** Sets the track's numeric id
+	 * @param trackId the track's numeric id
 	 */
 	public void setTrackId(Long trackId) {
 		this.trackId = trackId;

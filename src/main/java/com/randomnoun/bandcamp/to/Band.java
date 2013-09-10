@@ -16,7 +16,8 @@ public class Band {
 
     /** the numeric id of the band. */
 	long id;
-	/** the band's name. This may not be unique, especially if the band is shy about their name. */
+	/** the band's name. This may not be unique, especially if the band is 
+	 * <a href="http://api.bandcamp.com/api/band/3/search?key=vatnajokull&name=none&debug">shy about their name</a>. */
 	String name;
 	/** the band's subdomain. This will be unique across all the bands. */
 	String subdomain;
@@ -24,62 +25,63 @@ public class Band {
 	String url;
 	/** the band's alternate home page, not on Bandcamp. */
 	String offsiteUrl;
-	/**  Returns the id
-	 * @return the id
+	
+	/**  Returns the numeric id of the band
+	 * @return the numeric id of the band
 	 */
 	public long getId() {
 		return id;
 	}
-	/** Sets the id
-	 * @param id the id to set
+	/** Sets the numeric id of the band
+	 * @param id the numeric id of the band
 	 */
 	public void setId(long id) {
 		this.id = id;
 	}
-	/**  Returns the name
-	 * @return the name
+	/**  Returns the band's name
+	 * @return the band's name
 	 */
 	public String getName() {
 		return name;
 	}
-	/** Sets the name
-	 * @param name the name to set
+	/** Sets the band's name
+	 * @param name the the band's name to set
 	 */
 	public void setName(String name) {
 		this.name = name;
 	}
-	/**  Returns the subdomain
-	 * @return the subdomain
+	/**  Returns the band's subdomain. This will be unique across all the bands
+	 * @return the band's subdomain. 
 	 */
 	public String getSubdomain() {
 		return subdomain;
 	}
-	/** Sets the subdomain
-	 * @param subdomain the subdomain to set
+	/** Sets the band's subdomain. This will be unique across all the bands
+	 * @param subdomain the the band's subdomain. 
 	 */
 	public void setSubdomain(String subdomain) {
 		this.subdomain = subdomain;
 	}
-	/**  Returns the url
-	 * @return the url
+	/**  Returns the band's home page
+	 * @return the band's home page
 	 */
 	public String getUrl() {
 		return url;
 	}
-	/** Sets the url
-	 * @param url the url to set
+	/** Sets the band's home page
+	 * @param url the band's home page
 	 */
 	public void setUrl(String url) {
 		this.url = url;
 	}
-	/**  Returns the offsiteUrl
-	 * @return the offsiteUrl
+	/**  Returns the band's alternate home page, not on Bandcamp
+	 * @return the band's alternate home page, not on Bandcamp
 	 */
 	public String getOffsiteUrl() {
 		return offsiteUrl;
 	}
-	/** Sets the offsiteUrl
-	 * @param offsiteUrl the offsiteUrl to set
+	/** Sets the band's alternate home page, not on Bandcamp
+	 * @param offsiteUrl the band's alternate home page
 	 */
 	public void setOffsiteUrl(String offsiteUrl) {
 		this.offsiteUrl = offsiteUrl;
