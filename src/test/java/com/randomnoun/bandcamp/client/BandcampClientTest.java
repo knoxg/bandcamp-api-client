@@ -1,5 +1,9 @@
 package com.randomnoun.bandcamp.client;
 
+/* (c) 2013 randomnoun. All Rights Reserved. This work is licensed under a
+ * BSD Simplified License. (http://www.randomnoun.com/bsd-simplified.html)
+ */
+
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -27,7 +31,7 @@ public class BandcampClientTest extends TestCase {
 	BandcampClient client;
 	
 	private String getDevApiKey() {
-		/* We're going to get the Development API key from a file, so that it isn't checked into source control.
+		/* We're going to get the Development API key from a file, so that it isn't visible in source control.
 		 * Unless you look up the CVS history. Which you're not going to do, are you ? :) */
 		String os = System.getProperty("os.name");
 		String pathname = System.getProperty("com.randomnoun.unitTestPath");
