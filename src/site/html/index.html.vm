@@ -90,6 +90,11 @@ to use the bandcamp API.
 <p>This key should be supplied as a parameter to the 
 <a href="apidocs/com/randomnoun/bandcamp/client/BandcampClient.html">BandcampClient</a> constructor.
 
+
+<p>Use of the Bandcamp API is governed by the <a href="http://bandcamp.com/developer/api_terms_of_use">Bandcamp API Terms of Use Agreement</a>.
+This agreement also requires compliance with the Website's <a href="http://bandcamp.com/terms_of_use">Terms of Use</a> and
+<a href="http://bandcamp.com/privacy">Privacy Policy</a>.
+
 <!--
 Kind of hoping that this works
 -->

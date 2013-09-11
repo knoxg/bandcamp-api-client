@@ -58,6 +58,25 @@
 			<distribution>repo</distribution>
 			<comments>Simplified BSD License (BSD 2-clause license).</comments>
 		</license>
+		<license>
+			<name>Bandcamp API Terms of Use Agreement</name>
+			<url>http://bandcamp.com/developer/api_terms_of_use</url>
+			<distribution>repo</distribution>
+			<comments>Bandcamp API Terms of Use Agreement</comments>
+		</license>
+		<license>
+			<name>Bandcamp Terms of Use Agreement</name>
+			<url>http://bandcamp.com/terms_of_use</url>
+			<distribution>repo</distribution>
+			<comments>Bandcamp Terms of Use Agreement (referenced from Bandcamp API Terms of Use Agreement)</comments>
+		</license>
+		<license>
+			<name>Bandcamp Privacy Policy</name>
+			<url>http://bandcamp.com/privacy</url>
+			<distribution>repo</distribution>
+			<comments>Bandcamp Privacy Policy (referenced from Bandcamp API Terms of Use Agreement)</comments>
+		</license>
+		
 	</licenses>
 	<mailingLists>
 		<mailingList>
