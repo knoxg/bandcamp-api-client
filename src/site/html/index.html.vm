@@ -18,8 +18,15 @@ The pom.xml snippet I'm looking at looks like this:
 
 I just want to extract the url and update it to the final URL using the groupId and artifactId 
 mvn co-ordinates from the pom.xml
+
+Although now that this is going into central, I'll just replace it with that instead; not sure 
+if this should be
+  http://repo1.maven.org/maven2/ 
+or 
+  http://repo.maven.apache.org/maven2/
+   
 -->
-#set( $repos = "http://nexus.dev.randomnoun:8082/nexus/content/repositories/releases/" )
+#set( $repos = "http://repo1.maven.org/maven2/" )
 #set( $jarBasename = ${project.artifactId} + "-" + ${project.version} + ".jar" )
 #set( $srcBasename = ${project.artifactId} + "-" + ${project.version} + "-sources.jar" )
 #set( $url = ${project.groupId} )
