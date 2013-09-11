@@ -1,7 +1,13 @@
 package com.randomnoun.bandcamp.client;
 
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.FileReader;
+import java.io.IOException;
 import java.text.SimpleDateFormat;
 import java.util.List;
+import java.util.Properties;
 import java.util.TimeZone;
 
 import org.apache.commons.httpclient.HttpClient;
@@ -18,13 +24,31 @@ import junit.framework.TestCase;
 
 public class BandcampClientTest extends TestCase {
 
-	public static String DEV_API_KEY = "logskyldahlediferlaleraortug";
-	
 	BandcampClient client;
+	
+	private String getDevApiKey() {
+		/* We're going to get the Development API key from a file, so that it isn't checked into source control.
+		 * Unless you look up the CVS history. Which you're not going to do, are you ? :) */
+		String os = System.getProperty("os.name");
+		String pathname = System.getProperty("com.randomnoun.unitTestPath");
+		if (pathname==null) {
+			pathname = (os.toLowerCase().indexOf("win")>=0) ? "c:\\data\\unit-test-data" : "/opt/unit-test-data";
+		}
+		File path = new File(pathname);
+		File testDataFile = new File(path, "BandcampClientTest.properties");
+		Properties props = new Properties();
+		try {
+			props.load(new FileReader(testDataFile));
+			return props.getProperty("apiKey");
+		} catch (IOException e) {
+			throw new RuntimeException("Could not load test API key from '" + testDataFile.getAbsolutePath() + "'. " +
+		      "The path to this file can be modified by setting the 'com.randomnoun.unitTestPath' system property", e);
+		}
+	}
 	
 	protected void setUp() throws Exception {
 		super.setUp();
-		client = new BandcampClient(DEV_API_KEY);
+		client = new BandcampClient(getDevApiKey());
 		HttpClient httpClient = new HttpClient();
 		httpClient.getHttpConnectionManager().getParams().setConnectionTimeout(360 * 1000);
 		httpClient.getParams().setParameter("http.useragent", "User-Agent: com.randomnoun.bandcamp.bandcamp-api-client/1.0");
