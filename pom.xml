@@ -52,19 +52,20 @@
 		</license>
 		<license>
 			<name>Bandcamp API Terms of Use Agreement</name>
-			<url>http://bandcamp.com/developer/api_terms_of_use</url>
+			<!-- cached copy of http://bandcamp.com/developer/api_terms_of_use -->
+			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-api-terms-of-use.html</url>
 			<distribution>repo</distribution>
 			<comments>Bandcamp API Terms of Use Agreement</comments>
 		</license>
 		<license>
 			<name>Bandcamp Terms of Use Agreement</name>
-			<url>http://bandcamp.com/terms_of_use</url>
+			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-terms-of-use.html</url>
 			<distribution>repo</distribution>
 			<comments>Bandcamp Terms of Use Agreement (referenced from Bandcamp API Terms of Use Agreement)</comments>
 		</license>
 		<license>
 			<name>Bandcamp Privacy Policy</name>
-			<url>http://bandcamp.com/privacy</url>
+			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-privacy.html</url>
 			<distribution>repo</distribution>
 			<comments>Bandcamp Privacy Policy (referenced from Bandcamp API Terms of Use Agreement)</comments>
 		</license>
