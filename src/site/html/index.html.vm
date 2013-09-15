@@ -24,9 +24,11 @@ if this should be
   http://repo1.maven.org/maven2/ 
 or 
   http://repo.maven.apache.org/maven2/
+or  
+  http://central.maven.org/maven2/
    
 -->
-#set( $repos = "http://repo1.maven.org/maven2/" )
+#set( $repos = "http://central.maven.org/maven2/" )
 #set( $jarBasename = ${project.artifactId} + "-" + ${project.version} + ".jar" )
 #set( $srcBasename = ${project.artifactId} + "-" + ${project.version} + "-sources.jar" )
 #set( $url = ${project.groupId} )
