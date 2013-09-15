@@ -46,26 +46,33 @@
 	<licenses>
 		<license>
 			<name>Simplified BSD License</name>
-			<url>http://www.randomnoun.com/bsd-simplified.txt</url>
+			<url>http://www.randomnoun.com/licences/bsd-simplified.txt</url>
 			<distribution>repo</distribution>
 			<comments>Simplified BSD License (BSD 2-clause license).</comments>
 		</license>
+		<!-- these are always embedded as text and decoded as ISO-8859-1, regardless of mime type,
+		     see http://svn.apache.org/viewvc/maven/plugins/tags/maven-project-info-reports-plugin-2.7/src/main/java/org/apache/maven/report/projectinfo/LicenseReport.java?revision=1481609&view=markup
+		  -->
 		<license>
 			<name>Bandcamp API Terms of Use Agreement</name>
 			<!-- cached copy of http://bandcamp.com/developer/api_terms_of_use -->
-			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-api-terms-of-use.html</url>
+			<!-- <url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-api-terms-of-use.html</url> -->
+			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-api-terms-of-use.txt</url>
 			<distribution>repo</distribution>
 			<comments>Bandcamp API Terms of Use Agreement</comments>
+			<!-- doesnt work <linkOnly>true</linkOnly> -->
 		</license>
 		<license>
 			<name>Bandcamp Terms of Use Agreement</name>
-			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-terms-of-use.html</url>
+			<!--  <url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-terms-of-use.html</url>  -->
+			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-terms-of-use.txt</url>
 			<distribution>repo</distribution>
 			<comments>Bandcamp Terms of Use Agreement (referenced from Bandcamp API Terms of Use Agreement)</comments>
 		</license>
 		<license>
 			<name>Bandcamp Privacy Policy</name>
-			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-privacy.html</url>
+			<!-- <url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-privacy.html</url> -->
+			<url>http://www.randomnoun.com/licences/2013-09-13-bandcamp-privacy.txt</url>
 			<distribution>repo</distribution>
 			<comments>Bandcamp Privacy Policy (referenced from Bandcamp API Terms of Use Agreement)</comments>
 		</license>
