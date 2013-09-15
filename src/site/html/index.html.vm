@@ -74,7 +74,7 @@ or
 <sub class="small"><a href="${srcUrl}">${srcBasename}</a></sub>
 </p>
 
-<p>The links above are contained within the <a href="${repos}">randomnoun public maven repository</a>
+<p>The links above are contained within the <a href="${repos}">maven central repository</a>
 
 <hr/>
 
