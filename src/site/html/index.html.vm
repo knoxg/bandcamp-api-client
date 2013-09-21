@@ -87,6 +87,12 @@ List<Band> bands = client.getBandsByName("baron von luxxury");
 System.out.println(bands.get(0).getOffsiteUrl());
 </pre>
 
+which will produce the output
+
+<pre>
+http://www.luxxury.com
+</pre>
+
 <p>See the <a href="apidocs/index.html">Javadoc overview</a> for an example program that uses the API.  
 
 <p>The <a href="xref-test/index.html">unit tests</a> accompanying this project include further examples. 
