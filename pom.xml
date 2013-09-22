@@ -2,7 +2,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>com.randomnoun.bandcamp</groupId>
 	<artifactId>bandcamp-api-client</artifactId>
-	<version>0.0.16-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<description>Java project containing classes for the bandcamp API (http://bandcamp.com/developer)</description>
 	<url>http://code.randomnoun.com/bandcamp-api-client/index.html</url>
 	<name>Bandcamp API client</name>
@@ -34,7 +34,8 @@
 		<connection>scm:cvs:pserver:anonymous@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</connection>
 		<developerConnection>scm:cvs:pserver:vmaint@cvs.randomnoun.com:/randomnoun:bandcamp-api-client</developerConnection>
 		<url>http://cvs.randomnoun.com/cvsweb/cvsweb.cgi/bandcamp-api-client</url>
-    </scm>
+      <tag>bandcamp-api-client-1_0_0</tag>
+  </scm>
 	<issueManagement>
 		<system>jira</system>
 		<url>http://jira.dev.randomnoun/BANDCAMPAPICLIENT</url>
