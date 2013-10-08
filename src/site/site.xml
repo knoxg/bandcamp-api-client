@@ -19,49 +19,6 @@
     <version>1.0.0</version>
   </skin>
   
-  
-<!--   
-<custom>
-    <reflowSkin>
-      <theme>bootswatch-spacelab</theme>
-      <highlightJs>true</highlightJs>
-      <brand>
-        <name>My Project</name>
-        <href>http://github.com/andriusvelykis/reflow-maven-skin</href>
-      </brand>
-      <slogan>Super interesting project doing good things.</slogan>
-      <titleTemplate>%2$s | %1$s</titleTemplate>
-      <toc>top</toc>
-      <topNav>Download|reports</topNav>
-      <bottomNav>
-        <column>Main|Download</column>
-        <column>Documentation</column>
-        <column>reports|modules</column>
-      </bottomNav>
-      <bottomDescription>
-        This is a very good project doing interesting and valuable things.
-      </bottomDescription>
-      <pages>
-        <index project="project-id">
-          <shortTitle>Welcome</shortTitle>
-          <breadcrumbs>false</breadcrumbs>
-          <toc>false</toc>
-          <sections>
-            <carousel />
-            <body />
-            <sidebar />
-            <thumbs>2</thumbs>
-            <columns>3</columns>
-          </sections>
-        </index>
-        <developer-info>
-          <toc>sidebar</toc>
-        </developer-info>
-      </pages>
-    </reflowSkin>
-  </custom>
--->
-
  <custom>
     <reflowSkin>
       <!-- uncomment this for local dev and change protocolRelativeURLs to false (creates file:// URLs)   
@@ -155,9 +112,6 @@ Java bindings for the <a href="http://bandcamp.com/developer" title="Bandcamp">B
   
     <links>
       <item name="Download" href="index.html#Usage" />
-      <!--
-      <item name="GitHub project" href="http://github.com/andriusvelykis/reflow-maven-skin/" />
-      -->
     </links>
 
     <breadcrumbs>
@@ -166,10 +120,6 @@ Java bindings for the <a href="http://bandcamp.com/developer" title="Bandcamp">B
   
     <menu name="Main" inherit="top">
       <item name="Home" href="index.html" />
-      <!--
-      <item name="GitHub project" href="http://github.com/andriusvelykis/reflow-maven-skin/" />
-      <item name="Blog" href="http://andrius.velykis.lt/tag/reflow-maven-skin/" />
-      -->
       <item name="Release notes" href="changes-report.html" />
     </menu>
     <menu name="Download" inherit="top">
@@ -183,22 +133,6 @@ Java bindings for the <a href="http://bandcamp.com/developer" title="Bandcamp">B
       <item name="Source XRef" href="xref/index.html" />
       <item name="Test XRef" href="xref-test/index.html" />
     </menu>
-    <!--
-    <menu name="Tools" inherit="bottom">
-      <item name="Reflow Velocity tools" href="reflow-velocity-tools/" />
-      <item name="Tools Javadoc" href="reflow-velocity-tools/apidocs/" />
-    </menu>
-    -->
-    <!-- 
-    <menu name="Contribute" inherit="bottom">
-      <item name="Contribute" href="contribute.html" />
-      <item name="Issues" href="http://github.com/andriusvelykis/reflow-maven-skin/issues/" />
-      < ! - -
-      <item name="Fork on GitHub" href="http://github.com/andriusvelykis/reflow-maven-skin/" />
-      <item name="Donate" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=QWKNRFZH52828" />
-       - - >
-    </menu>
-     -->
     <menu name="Maven documentation" ref="reports" inherit="bottom"/>
   </body>  
     
