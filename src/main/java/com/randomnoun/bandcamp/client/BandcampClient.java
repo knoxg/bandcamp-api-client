@@ -353,11 +353,11 @@ public class BandcampClient {
 	private static Track toTrack(JSONObject trackJs) throws JSONException, BandcampException {
 		Track track = new Track();
 		track.setId(trackJs.getLong("track_id"));
-		track.setAlbumId(trackJs.getLong("album_id"));
+		// track.setAlbumId(trackJs.getLong("album_id")); not found
 		track.setBandId(trackJs.getLong("band_id"));
 		track.setTitle(trackJs.getString("title"));
-		track.setNumber(trackJs.getLong("number"));
-		track.setDuration(trackJs.getDouble("duration"));
+		// track.setNumber(trackJs.getLong("number")); not found
+		// track.setDuration(trackJs.getDouble("duration")); not found
 		if (trackJs.has("release_date")) {
 			track.setReleaseDate(new Date(trackJs.getLong("release_date")*1000));
 		}
@@ -371,7 +371,7 @@ public class BandcampClient {
 			track.setDownloadType(downloadType);
 		}
 		track.setUrl(trackJs.getString("url"));
-		track.setLyrics(trackJs.getString("lyrics"));
+		// track.setLyrics(trackJs.getString("lyrics")); // not found
 		if (trackJs.has("about")) {
 			track.setAboutText(trackJs.getString("about"));
 		}
