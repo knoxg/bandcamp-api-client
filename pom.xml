@@ -35,10 +35,6 @@
 		<developerConnection>scm:git:http://gitlab.dev.randomnoun/randomnoun/bandcamp-api-client.git</developerConnection>
 		<url>http://gitlab.dev.randomonun/mobapp/bandcamp-api-client</url>
   </scm>
-	<issueManagement>
-		<system>jira</system>
-		<url>http://jira.dev.randomnoun/BANDCAMPAPICLIENT</url>
-	</issueManagement>
 	<ciManagement>
 		<system>Bamboo</system>
 		<url>http://bamboo.dev.randomnoun:8085/bamboo/browse/MOBAPP-BANDCAMPAPICLIENT</url>
