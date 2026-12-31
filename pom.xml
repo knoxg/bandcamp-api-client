@@ -31,8 +31,8 @@
 	</dependencies>
 
 	<scm>
-		<connection>scm:git:ssh://git@gitlab.dev.randomnoun:2222/mobapp/bandcamp-api-client.git</connection>
-		<developerConnection>scm:git:ssh://git@gitlab.dev.randomnoun:2222/mobapp/bandcamp-api-client.git</developerConnection>
+		<connection>scm:git:http://gitlab.dev.randomnoun/mobapp/bandcamp-api-client.git</connection>
+		<developerConnection>scm:git:http://gitlab.dev.randomnoun/mobapp/bandcamp-api-client.git</developerConnection>
 		<url>http://gitlab.dev.randomonun/mobapp/bandcamp-api-client</url>
   </scm>
 	<issueManagement>
