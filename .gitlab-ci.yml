@@ -1,0 +1,11 @@
+# GitLab CI for bandcamp-api-client
+
+include:
+  - project: 'randomnoun/randomnoun-gitlab-ci-template'
+    ref: main
+    file: '/java/.gitlab-ci-template.yml'
+
+variables:
+  # private: not mirrored to github, and not on maven central
+  PUBLISH_GITHUB: "false"
+  PUBLISH_CENTRAL: "false"
